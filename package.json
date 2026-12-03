@@ -1,0 +1,25 @@
+{
+  "name": "nyayasetu-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NyayaSetu AI — verified Indian legal information, drafting and compliance platform",
+  "workspaces": [
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace apps/web",
+    "build": "npm run build --workspace apps/web",
+    "start": "npm run start --workspace apps/web",
+    "lint": "npm run lint --workspace apps/web",
+    "typecheck": "npm run typecheck --workspace apps/web",
+    "verify:rls": "python scripts/check_rls.py",
+    "verify:secrets": "python scripts/scan_secrets.py",
+    "verify:schema": "node scripts/verify_schema.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "dataset": "constitution_amendments",
+  "dataset_version": "2026.12.0",
+  "law_pack": "CONSTITUTION",
+  "source": {
+    "publisher": "Government of India",
+    "document": "Constitution (Amendment) Acts",
+    "retrieved_at": "2026-12-03",
+    "note": "These records are editorial overviews of amending Acts. They are explicitly labelled EDITORIAL_SUMMARY and must never be presented as bare statutory text."
+  },
+  "records": [
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "42",
+      "heading": "The Constitution (Forty-second Amendment) Act, 1976",
+      "content": "Added the words socialist, secular and integrity of the nation to the Preamble; inserted Part IVA on Fundamental Duties (Article 51A); and expanded the scope of constitutional amendment and judicial review provisions. Several of its changes were later reversed by the Constitution (Forty-fourth Amendment) Act, 1978.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 1976,
+        "affected_articles": ["Preamble", "39", "51A", "74", "368"],
+        "source": "Constitution (Forty-second Amendment) Act, 1976",
+        "tags": ["preamble", "fundamental-duties", "amendment"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "44",
+      "heading": "The Constitution (Forty-fourth Amendment) Act, 1978",
+      "content": "Reversed several changes made by the Forty-second Amendment, including restoring the pre-1976 position on judicial review and the amendment procedure; removed the right to property from Part III by omitting Article 19(1)(f) and Article 31, and provided for the constitutional right to property under Article 300A.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 1978,
+        "affected_articles": ["19", "31", "300A", "368"],
+        "source": "Constitution (Forty-fourth Amendment) Act, 1978",
+        "tags": ["right-to-property", "judicial-review", "amendment"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "86",
+      "heading": "The Constitution (Eighty-sixth Amendment) Act, 2002",
+      "content": "Inserted Article 21A, making free and compulsory education a fundamental right for children aged six to fourteen years; substituted Article 45; and inserted Article 51A(k).",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 2002,
+        "affected_articles": ["21A", "45", "51A"],
+        "source": "Constitution (Eighty-sixth Amendment) Act, 2002",
+        "tags": ["education", "fundamental-rights", "amendment"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "101",
+      "heading": "The Constitution (One Hundred and First Amendment) Act, 2016",
+      "content": "Introduced the Goods and Services Tax framework; inserted Articles 246A, 269A and 279A, and amended the distribution-of-taxes provisions in Articles 268 and 269.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 2016,
+        "affected_articles": ["246A", "268", "269A", "279A"],
+        "source": "Constitution (One Hundred and First Amendment) Act, 2016",
+        "tags": ["goods-and-services-tax", "fiscal-federalism", "amendment"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "103",
+      "heading": "The Constitution (One Hundred and Third Amendment) Act, 2019",
+      "content": "Provided for reservation of seats and posts for economically weaker sections by inserting clause (6) in Article 15 and clause (6) in Article 16.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 2019,
+        "affected_articles": ["15", "16"],
+        "source": "Constitution (One Hundred and Third Amendment) Act, 2019",
+        "tags": ["reservation", "economically-weaker-sections", "amendment"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_AMENDMENTS",
+      "act_name": "Constitution (Amendment) Acts",
+      "section_number": "106",
+      "heading": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+      "content": "Provided for women's reservation in the House of the People, the State Legislative Assemblies and the Legislative Assembly of the National Capital Territory of Delhi by inserting Articles 330A and 332A and amending Article 239AA, with effect linked to delimitation.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "document_type": "AMENDING_ACT_OVERVIEW",
+        "text_status": "EDITORIAL_SUMMARY",
+        "year": 2023,
+        "affected_articles": ["239AA", "330A", "332A"],
+        "source": "Constitution (One Hundred and Sixth Amendment) Act, 2023",
+        "tags": ["womens-reservation", "delimitation", "amendment"]
+      }
+    }
+  ]
+}

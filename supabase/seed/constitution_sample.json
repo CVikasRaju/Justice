@@ -1,0 +1,165 @@
+{
+  "dataset": "constitution_of_india",
+  "dataset_version": "2026.12.0",
+  "law_pack": "CONSTITUTION",
+  "source": {
+    "publisher": "Government of India",
+    "document": "The Constitution of India (as amended)",
+    "retrieved_at": "2026-12-03",
+    "note": "Bare-Act text of key fundamental-rights Articles. Article 226 is stored as an explicit excerpt of clauses (1) and (2)."
+  },
+  "records": [
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "14",
+      "heading": "Equality before law",
+      "content": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "14",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "tags": ["equality", "rule-of-law", "fundamental-rights"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "19",
+      "heading": "Protection of certain rights regarding freedom of speech, etc.",
+      "content": "(1) All citizens shall have the right— (a) to freedom of speech and expression; (b) to assemble peaceably and without arms; (c) to form associations or unions or co-operative societies; (d) to move freely throughout the territory of India; (e) to reside and settle in any part of the territory of India; (f) to acquire, hold and dispose of property; and (g) to practise any profession, or to carry on any occupation, trade or business. (2) Nothing in sub-clause (a) of clause (1) shall affect the operation of any existing law, or prevent the State from making any law, in so far as such law imposes reasonable restrictions on the exercise of the right conferred by the said sub-clause in the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality or in relation to contempt of court, defamation or incitement to an offence. (3) Nothing in sub-clause (b) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (4) Nothing in sub-clause (c) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the sovereignty and integrity of India or public order or morality, reasonable restrictions on the exercise of the right conferred by the said sub-clause. (5) Nothing in sub-clauses (d) and (e) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, reasonable restrictions on the exercise of any of the rights conferred by the said sub-clauses either in the interests of the general public or for the protection of the interests of any Scheduled Tribe. (6) Nothing in sub-clause (g) of the said clause shall affect the operation of any existing law in so far as it imposes, or prevent the State from making any law imposing, in the interests of the general public, reasonable restrictions on the exercise of the right conferred by the said sub-clause, and, in particular, nothing in the said sub-clause shall affect the operation of any existing law in so far as it relates to, or prevent the State from making any law relating to,— (i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business, or (ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "19",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "amendments": [
+          "Constitution (First Amendment) Act, 1951",
+          "Constitution (Sixteenth Amendment) Act, 1963",
+          "Constitution (Forty-fourth Amendment) Act, 1978",
+          "Constitution (Ninety-seventh Amendment) Act, 2011"
+        ],
+        "tags": ["freedom-of-speech", "assembly", "association", "movement", "profession"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "20",
+      "heading": "Protection in respect of conviction for offences",
+      "content": "(1) No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence, nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence. (2) No person shall be prosecuted and punished for the same offence more than once. (3) No person accused of any offence shall be compelled to be a witness against himself.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "20",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "tags": ["ex-post-facto", "double-jeopardy", "self-incrimination"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "21",
+      "heading": "Protection of life and personal liberty",
+      "content": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "21",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "tags": ["life", "personal-liberty", "due-process", "arrest"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "21A",
+      "heading": "Right to education",
+      "content": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "21A",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "introduced_by": "Constitution (Eighty-sixth Amendment) Act, 2002",
+        "tags": ["education", "children", "free-and-compulsory"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "22",
+      "heading": "Protection against arrest and detention in certain cases",
+      "content": "(1) No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice. (2) Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate and no such person shall be detained in custody beyond the said period without the authority of a magistrate. (3) Nothing in clauses (1) and (2) shall apply— (a) to any person who for the time being is an enemy alien; or (b) to any person who is arrested or detained under any law providing for preventive detention. (4) No law providing for preventive detention shall authorise the detention of a person for a longer period than three months unless— (a) an Advisory Board consisting of persons who are, or have been, or are qualified to be appointed as, Judges of a High Court has reported before the expiration of the said period of three months that there is in its opinion sufficient cause for such detention: Provided that nothing in this sub-clause shall authorise the detention of any person beyond the maximum period prescribed by any law made by Parliament under sub-clause (b) of clause (7); or (b) such person is detained in accordance with the provisions of any law made by Parliament under sub-clauses (a) and (b) of clause (7). (5) When any person is detained in pursuance of an order made under any law providing for preventive detention, the authority making the order shall, as soon as may be, communicate to such person the grounds on which the order has been made and shall afford him the earliest opportunity of making a representation against the order. (6) Nothing in clause (5) shall require the authority making any such order as is referred to in that clause to disclose facts which such authority considers to be against the public interest to disclose. (7) Parliament may by law prescribe— (a) the circumstances under which, and the class or classes of cases in which, a person may be detained for a period longer than three months under any law providing for preventive detention without obtaining the opinion of an Advisory Board in accordance with the provisions of sub-clause (a) of clause (4); (b) the maximum period for which any person may in any class or classes of cases be detained under any law providing for preventive detention; and (c) the procedure to be followed by an Advisory Board in an inquiry under sub-clause (a) of clause (4).",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "22",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "tags": ["arrest", "grounds-of-arrest", "legal-practitioner", "twenty-four-hours"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "32",
+      "heading": "Remedies for enforcement of rights conferred by this Part",
+      "content": "(1) The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed. (2) The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part. (3) Without prejudice to the powers conferred on the Supreme Court by clauses (1) and (2), Parliament may by law empower any other court to exercise within the local limits of its jurisdiction all or any of the powers exercisable by the Supreme Court under clause (2). (4) The right guaranteed by this article shall not be suspended except as otherwise provided for by this Constitution.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "III",
+        "article": "32",
+        "chapter": "Fundamental Rights",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "FULL",
+        "tags": ["writ", "supreme-court", "habeas-corpus", "mandamus"]
+      }
+    },
+    {
+      "act_code": "CONSTITUTION_INDIA",
+      "act_name": "The Constitution of India",
+      "section_number": "226",
+      "heading": "Power of High Courts to issue certain writs",
+      "content": "(1) Notwithstanding anything in article 32, every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including in appropriate cases, any Government, within those territories directions, orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, or any of them, for the enforcement of any of the rights conferred by Part III and for any other purpose. (2) The power conferred by clause (1) to issue directions, orders or writs to any Government, authority or person may also be exercised by any High Court exercising jurisdiction in relation to the territories within which the cause of action, wholly or in part, arises for the exercise of such power, notwithstanding that the seat of such Government or authority or the residence of such person is not within those territories.",
+      "status": "ACTIVE",
+      "law_pack": "CONSTITUTION",
+      "metadata": {
+        "part": "VI",
+        "article": "226",
+        "chapter": "The High Courts in the States",
+        "jurisdiction": "Union of India",
+        "document_type": "CONSTITUTIONAL_ARTICLE",
+        "text_status": "EXCERPT",
+        "included_clauses": ["1", "2"],
+        "tags": ["writ", "high-court", "habeas-corpus", "mandamus", "alternative-remedy"]
+      }
+    }
+  ]
+}

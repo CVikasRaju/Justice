@@ -1,0 +1,609 @@
+{
+  "dataset": "statutory_crosswalk_core",
+  "dataset_version": "2026.12.0",
+  "source": {
+    "publisher": "National Crime Records Bureau, Ministry of Home Affairs",
+    "tables": [
+      "SectionTableBNS.html",
+      "SectionTableBNSS.html"
+    ],
+    "retrieved_at": "2026-12-03",
+    "note": "Section-level mappings from the NCRB correspondence tables. Sub-section detail is recorded in the change summary."
+  },
+  "records": [
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "415",
+      "new_act_code": "BNS_2023",
+      "new_section": "318",
+      "change_summary": "The definition of cheating is folded into BNS 318(1), with the Explanation on dishonest concealment retained.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "417",
+      "new_act_code": "BNS_2023",
+      "new_section": "318",
+      "change_summary": "Punishment for simple cheating is folded into BNS 318(2).",
+      "punishment_delta": "Maximum imprisonment increased from one year to three years, or fine, or both.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "418",
+      "new_act_code": "BNS_2023",
+      "new_section": "318",
+      "change_summary": "Cheating with knowledge of likely wrongful loss is folded into BNS 318(3).",
+      "punishment_delta": "Maximum imprisonment increased from three years to five years, or fine, or both.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "420",
+      "new_act_code": "BNS_2023",
+      "new_section": "318",
+      "change_summary": "Cheating and dishonestly inducing delivery of property is folded into BNS 318(4).",
+      "punishment_delta": "No change in the maximum punishment of seven years and fine; the offence is now charged under BNS 318(4).",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "406",
+      "new_act_code": "BNS_2023",
+      "new_section": "316",
+      "change_summary": "Punishment for criminal breach of trust is folded into BNS 316(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "302",
+      "new_act_code": "BNS_2023",
+      "new_section": "103",
+      "change_summary": "Punishment for murder is retained in BNS 103(1); BNS 103(2) adds an aggravated punishment for murder committed by a group of five or more on discriminatory grounds.",
+      "punishment_delta": "Death or imprisonment for life and fine is retained; a new group-murder aggravation is added.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "304",
+      "new_act_code": "BNS_2023",
+      "new_section": "105",
+      "change_summary": "Culpable homicide not amounting to murder is moved to BNS 105 with the same two-tier punishment structure.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "304A",
+      "new_act_code": "BNS_2023",
+      "new_section": "106",
+      "change_summary": "Causing death by negligence is moved to BNS 106, with a separate lower ceiling for registered medical practitioners.",
+      "punishment_delta": "Maximum imprisonment raised from two years to five years; registered medical practitioners face up to two years.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "307",
+      "new_act_code": "BNS_2023",
+      "new_section": "109",
+      "change_summary": "Attempt to murder is moved to BNS 109.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "323",
+      "new_act_code": "BNS_2023",
+      "new_section": "115",
+      "change_summary": "Punishment for voluntarily causing hurt is folded into BNS 115(2).",
+      "punishment_delta": "Maximum fine raised from one thousand rupees to ten thousand rupees.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "325",
+      "new_act_code": "BNS_2023",
+      "new_section": "117",
+      "change_summary": "Punishment for voluntarily causing grievous hurt is folded into BNS 117(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "324",
+      "new_act_code": "BNS_2023",
+      "new_section": "118",
+      "change_summary": "Voluntarily causing hurt by dangerous weapons or means is folded into BNS 118(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "326",
+      "new_act_code": "BNS_2023",
+      "new_section": "118",
+      "change_summary": "Voluntarily causing grievous hurt by dangerous weapons or means is folded into BNS 118(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "375",
+      "new_act_code": "BNS_2023",
+      "new_section": "63",
+      "change_summary": "The definition of rape is moved to BNS 63 and expanded to cover additional acts.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "376",
+      "new_act_code": "BNS_2023",
+      "new_section": "64",
+      "change_summary": "Punishment for rape is moved to BNS 64; the aggravated categories in BNS 64(2) include additional relationships of trust and authority.",
+      "punishment_delta": "Minimum rigorous imprisonment of ten years, extendable to life, which means the remainder of the person's natural life, and fine.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "354",
+      "new_act_code": "BNS_2023",
+      "new_section": "74",
+      "change_summary": "Assault or use of criminal force to a woman with intent to outrage her modesty is moved to BNS 74.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "498A",
+      "new_act_code": "BNS_2023",
+      "new_section": "85",
+      "change_summary": "Cruelty by a husband or relative is moved to BNS 85; the definition of cruelty remains in BNS 86.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "509",
+      "new_act_code": "BNS_2023",
+      "new_section": "79",
+      "change_summary": "Word, gesture or act intended to insult the modesty of a woman is moved to BNS 79.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "153A",
+      "new_act_code": "BNS_2023",
+      "new_section": "196",
+      "change_summary": "Promoting enmity between different groups is moved to BNS 196.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "499",
+      "new_act_code": "BNS_2023",
+      "new_section": "356",
+      "change_summary": "The definition of defamation is folded into BNS 356(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "500",
+      "new_act_code": "BNS_2023",
+      "new_section": "356",
+      "change_summary": "Punishment for defamation is folded into BNS 356(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "503",
+      "new_act_code": "BNS_2023",
+      "new_section": "351",
+      "change_summary": "Criminal intimidation is folded into BNS 351(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "506",
+      "new_act_code": "BNS_2023",
+      "new_section": "351",
+      "change_summary": "Punishment for criminal intimidation is folded into BNS 351(2) and (3).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "504",
+      "new_act_code": "BNS_2023",
+      "new_section": "352",
+      "change_summary": "Intentional insult with intent to provoke breach of the peace is moved to BNS 352.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "379",
+      "new_act_code": "BNS_2023",
+      "new_section": "303",
+      "change_summary": "Punishment for theft is folded into BNS 303(2), which adds community service as a sentencing option for certain cases.",
+      "punishment_delta": "Imprisonment up to three years, or fine, or both; community service is added for a first-time or property-restored case as specified.",
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "392",
+      "new_act_code": "BNS_2023",
+      "new_section": "309",
+      "change_summary": "Punishment for robbery is folded into BNS 309(4).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "395",
+      "new_act_code": "BNS_2023",
+      "new_section": "310",
+      "change_summary": "Punishment for dacoity is folded into BNS 310(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "447",
+      "new_act_code": "BNS_2023",
+      "new_section": "329",
+      "change_summary": "Punishment for criminal trespass is folded into BNS 329(3).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "448",
+      "new_act_code": "BNS_2023",
+      "new_section": "329",
+      "change_summary": "Punishment for house-trespass is folded into BNS 329(4).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "463",
+      "new_act_code": "BNS_2023",
+      "new_section": "336",
+      "change_summary": "Forgery is folded into BNS 336(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "465",
+      "new_act_code": "BNS_2023",
+      "new_section": "336",
+      "change_summary": "Punishment for forgery is folded into BNS 336(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "141",
+      "new_act_code": "BNS_2023",
+      "new_section": "189",
+      "change_summary": "Unlawful assembly is folded into BNS 189(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "149",
+      "new_act_code": "BNS_2023",
+      "new_section": "190",
+      "change_summary": "Common-object liability of every member of an unlawful assembly is moved to BNS 190.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "120A",
+      "new_act_code": "BNS_2023",
+      "new_section": "61",
+      "change_summary": "The definition of criminal conspiracy is folded into BNS 61(1).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "120B",
+      "new_act_code": "BNS_2023",
+      "new_section": "61",
+      "change_summary": "Punishment for criminal conspiracy is folded into BNS 61(2).",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IPC_1860",
+      "old_section": "298",
+      "new_act_code": "BNS_2023",
+      "new_section": "302",
+      "change_summary": "Uttering words with deliberate intent to wound religious feelings is moved to BNS 302.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "2",
+      "new_act_code": "BNSS_2023",
+      "new_section": "2",
+      "change_summary": "Definitions are restructured; BNSS 2 adds definitions for audio-video electronic and bail, and omits CrPC definitions such as India, metropolitan area, pleader and prescribed.",
+      "punishment_delta": null,
+      "procedural_delta": "New definitions for audio-video electronic means and bail."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "41",
+      "new_act_code": "BNSS_2023",
+      "new_section": "35",
+      "change_summary": "When police may arrest without warrant is moved to BNSS 35, with additional conditions on arrests for offences punishable up to seven years.",
+      "punishment_delta": null,
+      "procedural_delta": "Arrest for offences punishable up to seven years requires recorded reasons and satisfaction of necessity grounds; a notice of appearance under BNSS 35(3) to 35(6) replaces CrPC 41A."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "41A",
+      "new_act_code": "BNSS_2023",
+      "new_section": "35",
+      "change_summary": "Notice of appearance before a police officer is folded into BNSS 35(3) to 35(6).",
+      "punishment_delta": null,
+      "procedural_delta": "The notice must be served in the prescribed manner; non-compliance is governed by BNSS 35."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "41B",
+      "new_act_code": "BNSS_2023",
+      "new_section": "36",
+      "change_summary": "Procedure of arrest and duties of the arresting officer is moved to BNSS 36.",
+      "punishment_delta": null,
+      "procedural_delta": "The officer must bear an accurate, visible identification of name and rank, prepare an arrest memo with a witness, and inform a relative or friend."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "44",
+      "new_act_code": "BNSS_2023",
+      "new_section": "41",
+      "change_summary": "Arrest by a Magistrate is moved to BNSS 41.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "50",
+      "new_act_code": "BNSS_2023",
+      "new_section": "47",
+      "change_summary": "Person arrested to be informed of grounds of arrest and of right to bail is moved to BNSS 47.",
+      "punishment_delta": null,
+      "procedural_delta": "Full particulars of the offence and the right to bail must be communicated forthwith."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "52",
+      "new_act_code": "BNSS_2023",
+      "new_section": "50",
+      "change_summary": "Power to seize offensive weapons is moved to BNSS 50.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "56",
+      "new_act_code": "BNSS_2023",
+      "new_section": "57",
+      "change_summary": "Person arrested to be taken before a Magistrate or officer in charge is moved to BNSS 57.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "57",
+      "new_act_code": "BNSS_2023",
+      "new_section": "58",
+      "change_summary": "Person arrested not to be detained more than twenty-four hours is moved to BNSS 58.",
+      "punishment_delta": null,
+      "procedural_delta": "Production before the nearest Magistrate must occur within twenty-four hours, excluding journey time."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "135",
+      "new_act_code": "BNSS_2023",
+      "new_section": "154",
+      "change_summary": "Order to obey or show cause is moved to BNSS 154.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "138",
+      "new_act_code": "BNSS_2023",
+      "new_section": "157",
+      "change_summary": "Procedure where the person appears to show cause is moved to BNSS 157.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "146",
+      "new_act_code": "BNSS_2023",
+      "new_section": "165",
+      "change_summary": "Power to attach the subject of dispute and appoint a receiver is moved to BNSS 165.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "148",
+      "new_act_code": "BNSS_2023",
+      "new_section": "167",
+      "change_summary": "Local inquiry is moved to BNSS 167.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "154",
+      "new_act_code": "BNSS_2023",
+      "new_section": "173",
+      "change_summary": "Information in cognizable cases (FIR) is moved to BNSS 173.",
+      "punishment_delta": null,
+      "procedural_delta": "An FIR may be registered irrespective of the area where the offence is committed (Zero FIR); an e-FIR must be signed within three days; a free copy must be given to the informant or victim."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "155",
+      "new_act_code": "BNSS_2023",
+      "new_section": "174",
+      "change_summary": "Information as to non-cognizable cases is moved to BNSS 174.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "157",
+      "new_act_code": "BNSS_2023",
+      "new_section": "176",
+      "change_summary": "Procedure for investigation is moved to BNSS 176.",
+      "punishment_delta": null,
+      "procedural_delta": "BNSS 176(3) requires a forensic expert to visit the crime scene and videography of the process for offences punishable with seven years or more, subject to State notification within five years."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "158",
+      "new_act_code": "BNSS_2023",
+      "new_section": "177",
+      "change_summary": "Report how submitted is moved to BNSS 177.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "160",
+      "new_act_code": "BNSS_2023",
+      "new_section": "179",
+      "change_summary": "Power to require attendance of witnesses is moved to BNSS 179.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "161",
+      "new_act_code": "BNSS_2023",
+      "new_section": "180",
+      "change_summary": "Examination of witnesses by police is moved to BNSS 180.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "162",
+      "new_act_code": "BNSS_2023",
+      "new_section": "181",
+      "change_summary": "Statements to police and their use in evidence are moved to BNSS 181.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "164",
+      "new_act_code": "BNSS_2023",
+      "new_section": "183",
+      "change_summary": "Recording of confessions and statements is moved to BNSS 183.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "164A",
+      "new_act_code": "BNSS_2023",
+      "new_section": "184",
+      "change_summary": "Medical examination of the victim of rape is moved to BNSS 184.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "165",
+      "new_act_code": "BNSS_2023",
+      "new_section": "185",
+      "change_summary": "Search by a police officer is moved to BNSS 185.",
+      "punishment_delta": null,
+      "procedural_delta": "BNSS 105 separately requires the search and seizure process, including the seizure list and witness signatures, to be recorded by audio-video electronic means and forwarded to a Magistrate."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "167",
+      "new_act_code": "BNSS_2023",
+      "new_section": "187",
+      "change_summary": "Procedure when investigation cannot be completed in twenty-four hours is moved to BNSS 187.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "173",
+      "new_act_code": "BNSS_2023",
+      "new_section": "193",
+      "change_summary": "Report of a police officer on completion of investigation (charge sheet) is moved to BNSS 193.",
+      "punishment_delta": null,
+      "procedural_delta": "BNSS 193 adds timelines and further particulars for the completion report, including electronic mode."
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "174",
+      "new_act_code": "BNSS_2023",
+      "new_section": "194",
+      "change_summary": "Police to inquire and report on suicide is moved to BNSS 194.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "175",
+      "new_act_code": "BNSS_2023",
+      "new_section": "195",
+      "change_summary": "Power to summon persons is moved to BNSS 195.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "CRPC_1973",
+      "old_section": "176",
+      "new_act_code": "BNSS_2023",
+      "new_section": "196",
+      "change_summary": "Inquiry by a Magistrate into cause of death is moved to BNSS 196.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IEA_1872",
+      "old_section": "65A",
+      "new_act_code": "BSA_2023",
+      "new_section": "62",
+      "change_summary": "Special provisions as to evidence relating to electronic records are moved to BSA 62.",
+      "punishment_delta": null,
+      "procedural_delta": null
+    },
+    {
+      "old_act_code": "IEA_1872",
+      "old_section": "65B",
+      "new_act_code": "BSA_2023",
+      "new_section": "63",
+      "change_summary": "Admissibility of electronic records is moved to BSA 63.",
+      "punishment_delta": null,
+      "procedural_delta": "BSA 63(4) requires a certificate in the prescribed form to accompany the electronic record at each instance it is submitted for admission."
+    }
+  ]
+}

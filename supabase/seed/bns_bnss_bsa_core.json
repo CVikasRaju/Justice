@@ -1,0 +1,952 @@
+{
+  "dataset": "bns_bnss_bsa_core",
+  "dataset_version": "2026.12.0",
+  "law_pack": "CORE_CRIMINAL",
+  "source": {
+    "publisher": "India Code, Government of India",
+    "retrieved_at": "2026-12-03",
+    "note": "Bare-Act text extracted from the official India Code act PDFs."
+  },
+  "acts": [
+    {
+      "act_code": "BNS_2023",
+      "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+      "records": [
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "61",
+          "heading": "Criminal conspiracy",
+          "content": "(1) When two or more persons agree with the common object to do, or cause to be done— (a) an illegal act; or (b) an act which is not illegal by illegal means, such an agreement is designated a criminal conspiracy: Provided that no agreement except an agreement to commit an offence shall amount to a criminal conspiracy unless some act besides the agreement is done by one or more parties to such agreement in pursuance thereof. Explanation.—It is immaterial whether the illegal act is the ultimate object of such agreement, or is merely incidental to that object. (2) Whoever is a party to a criminal conspiracy,— (a) to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, shall, where no express provision is made in this Sanhita for the punishment of such a conspiracy, be punished in the same manner as if he had abetted such offence; (b) other than a criminal conspiracy to commit an offence punishable as aforesaid shall be punished with imprisonment of either description for a term not exceeding six months, or with fine or with both. Of attempt 62. Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment.—Whoever attempts to commit an offence punishable by this Sanhita with imprisonment for life or imprisonment, or to cause such an offence to be committed, and in such attempt does any act towards the commission of the offence, shall, where no express provision is made by this Sanhita for the punishment of such attempt, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence, or with such fine as is provided for the offence, or with both. Illustrations. (a) A makes an attempt to steal some jewels by breaking open a box, and finds after so opening the box, that there is no jewel in it. He has done an act towards the commission of theft, and therefore is guilty under this section. (b) A makes an attempt to pick the pocket of Z by thrusting his hand into Z’s pocket. A fails in the attempt in consequence of Z’s having nothing in his pocket. A is guilty under this section.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "conspiracy",
+              "criminal"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "63",
+          "heading": "Rape",
+          "content": "A man is said to commit “rape” if he— (a) penetrates his penis, to any extent, into the vagina, mouth, urethra or anus of a woman or makes her to do so with him or any other person; or (b) inserts, to any extent, any object or a part of the body, not being the penis, into the vagina, the urethra or anus of a woman or makes her to do so with him or any other person; or (c) manipulates any part of the body of a woman so as to cause penetration into the vagina, urethra, anus or any part of body of such woman or makes her to do so with him or any other person; or (d) applies his mouth to the vagina, anus, urethra of a woman or makes her to do so with him or any other person, under the circumstances falling under any of the following seven descriptions:— (i) against her will; (ii) without her consent; (iii) with her consent, when her consent has been obtained by putting her or any person in whom she is interested, in fear of death or of hurt; (iv) with her consent, when the man knows that he is not her husband and that her consent is given because she believes that he is another man to whom she is or believes herself to be lawfully married; (v) with her consent when, at the time of giving such consent, by reason of unsoundness of mind or intoxication or the administration by him personally or through another of any stupefying or unwholesome substance, she is unable to understand the nature and consequences of that to which she gives consent; (vi) with or without her consent, when she is under eighteen years of age; (vii) when she is unable to communicate consent. Explanation 1.—For the purposes of this section, “vagina” shall also include labia majora. Explanation 2.—Consent means an unequivocal voluntary agreement when the woman by words, gestures or any form of verbal or non-verbal communication, communicates willingness to participate in the specific sexual act: Provided that a woman who does not physically resist to the act of penetration shall not by the reason only of that fact, be regarded as consenting to the sexual activity. Exception 1.—A medical procedure or intervention shall not constitute rape. Exception 2.—Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "rape"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "64",
+          "heading": "Punishment for rape",
+          "content": "(1) Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine. (2) Whoever,— (a) being a police officer, commits rape,— (i) within the limits of the police station to which such police officer is appointed; or (ii) in the premises of any station house; or (iii) on a woman in such police officer’s custody or in the custody of a police officer subordinate to such police officer; or (b) being a public servant, commits rape on a woman in such public servant’s custody or in the custody of a public servant subordinate to such public servant; or (c) being a member of the armed forces deployed in an area by the Central Government or a State Government commits rape in such area; or (d) being on the management or on the staff of a jail, remand home or other place of custody established by or under any law for the time being in force or of a women’s or children’s institution, commits rape on any inmate of such jail, remand home, place or institution; or (e) being on the management or on the staff of a hospital, commits rape on a woman in that hospital; or (f) being a relative, guardian or teacher of, or a person in a position of trust or authority towards the woman, commits rape on such woman; or (g) commits rape during communal or sectarian violence; or (h) commits rape on a woman knowing her to be pregnant; or (i) commits rape, on a woman incapable of giving consent; or (j) being in a position of control or dominance over a woman, commits rape on such woman; or (k) commits rape on a woman suffering from mental or physical disability; or (l) while committing rape causes grievous bodily harm or maims or disfigures or endangers the life of a woman; or (m) commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine. Explanation.—For the purposes of this sub-section,— (a) “armed forces” means the naval, army and air forces and includes any member of the Armed Forces constituted under any law for the time being in force, including the paramilitary forces and any auxiliary forces that are under the control of the Central Government or the State Government; (b) “hospital” means the precincts of the hospital and includes the precincts of any institution for the reception and treatment of persons during convalescence or of persons requiring medical attention or rehabilitation; (c) “police officer” shall have the same meaning as assigned to the expression “police” under the Police Act, 1861 (5 of 1861); (d) “women’s or children’s institution” means an institution, whether called an orphanage or a home for neglected women or children or a widow’s home or an institution called by any other name, which is established and maintained for the reception and care of women or children.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "punishment",
+              "rape"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "74",
+          "heading": "Assault or use of criminal force to woman with intent to outrage her modesty",
+          "content": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "assault",
+              "criminal",
+              "force",
+              "her",
+              "intent",
+              "modesty"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "85",
+          "heading": "Husband or relative of husband of a woman subjecting her to cruelty",
+          "content": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "cruelty",
+              "her",
+              "husband",
+              "relative",
+              "subjecting",
+              "woman"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "100",
+          "heading": "Culpable homicide",
+          "content": "Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culpable homicide. Illustrations. (a) A lays sticks and turf over a pit, with the intention of thereby causing death, or with the knowledge that death is likely to be thereby caused. Z, believing the ground to be firm, treads on it, falls in and is killed. A has committed the offence of culpable homicide. (b) A knows Z to be behind a bush. B does not know it. A, intending to cause, or knowing it to be likely to cause Z’s death, induces B to fire at the bush. B fires and kills Z. Here B may be guilty of no offence; but A has committed the offence of culpable homicide. (c) A, by shooting at a fowl with intent to kill and steal it, kills B, who is behind a bush; A not knowing that he was there. Here, although A was doing an unlawful act, he was not guilty of culpable homicide, as he did not intend to kill B, or to cause death by doing an act that he knew was likely to cause death. Explanation 1.—A person who causes bodily injury to another who is labouring under a disorder, disease or bodily infirmity, and thereby accelerates the death of that other, shall be deemed to have caused his death. Explanation 2.—Where death is caused by bodily injury, the person who causes such bodily injury shall be deemed to have caused the death, although by resorting to proper remedies and skilful treatment the death might have been prevented. Explanation 3.—The causing of the death of a child in the mother’s womb is not homicide. But it may amount to culpable homicide to cause the death of a living child, if any part of that child has been brought forth, though the child may not have breathed or been completely born.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "culpable",
+              "homicide"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "101",
+          "heading": "Murder",
+          "content": "Except in the cases hereinafter excepted, culpable homicide is murder,— (a) if the act by which the death is caused is done with the intention of causing death; or (b) if the act by which the death is caused is done with the intention of causing such bodily injury as the offender knows to be likely to cause the death of the person to whom the harm is caused; or (c) if the act by which the death is caused is done with the intention of causing bodily injury to any person and the bodily injury intended to be inflicted is sufficient in the ordinary course of nature to cause death; or (d) if the person committing the act by which the death is caused, knows that it is so imminently dangerous that it must, in all probability, cause death, or such bodily injury as is likely to cause death, and commits such act without any excuse for incurring the risk of causing death or such injury as aforesaid. Illustrations. (a) A shoots Z with the intention of killing him. Z dies in consequence. A commits murder. (b) A, knowing that Z is labouring under such a disease that a blow is likely to cause his death, strikes him with the intention of causing bodily injury. Z dies in consequence of the blow. A is guilty of murder, although the blow might not have been sufficient in the ordinary course of nature to cause the death of a person in a sound state of health. But if A, not knowing that Z is labouring under any disease, gives him such a blow as would not in the ordinary course of nature kill a person in a sound state of health, here A, although he may intend to cause bodily injury, is not guilty of murder, if he did not intend to cause death, or such bodily injury as in the ordinary course of nature would cause death. (c) A intentionally gives Z a sword-cut or club-wound sufficient to cause the death of a man in the ordinary course of nature. Z dies in consequence. Here A is guilty of murder, although he may not have intended to cause Z’s death. (d) A without any excuse fires a loaded cannon into a crowd of persons and kills one of them. A is guilty of murder, although he may not have had a premeditated design to kill any particular individual. Exception 1.—Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the death of the person who gave the provocation or causes the death of any other person by mistake or accident: Provided that the provocation is not,— (a) sought or voluntarily provoked by the offender as an excuse for killing or doing harm to any person; (b) given by anything done in obedience to the law, or by a public servant in the lawful exercise of the powers of such public servant; (c) given by anything done in the lawful exercise of the right of private defence. Explanation.—Whether the provocation was grave and sudden enough to prevent the offence from amounting to murder is a question of fact. Illustrations. (a) A, under the influence of passion excited by a provocation given by Z, intentionally kills Y, Z’s child. This is murder, in as much as the provocation was not given by the child, and the death of the child was not caused by accident or misfortune in doing an act caused by the provocation. (b) Y gives grave and sudden provocation to A. A, on this provocation, fires a pistol at Y, neither intending nor knowing himself to be likely to kill Z, who is near him, but out of sight. A kills Z. Here A has not committed murder, but merely culpable homicide. (c) A is lawfully arrested by Z, a bailiff. A is excited to sudden and violent passion by the arrest, and kills Z. This is murder, in as much as the provocation was given by a thing done by a public servant in the exercise of his powers. (d) A appears as a witness before Z, a Magistrate. Z says that he does not believe a word of A’s deposition, and that A has perjured himself. A is moved to sudden passion by these words, and kills Z. This is murder. (e) A attempts to pull Z’s nose. Z, in the exercise of the right of private defence, lays hold of A to prevent him from doing so. A is moved to sudden and violent passion in consequence, and kills Z. This is murder, in as much as the provocation was giving by a thing done in the exercise of the right of private defence. (f) Z strikes B. B is by this provocation excited to violent rage. A, a bystander, intending to take advantage of B’s rage, and to cause him to kill Z, puts a knife into B’s hand for that purpose. B kills Z with the knife. Here B may have committed only culpable homicide, but A is guilty of murder. Exception 2.—Culpable homicide is not murder if the offender in the exercise in good faith of the right of private defence of person or property, exceeds the power given to him by law and causes the death of the person against whom he is exercising such right of defence without premeditation, and without any intention of doing more harm than is necessary for the purpose of such defence. Illustration. Z attempts to horsewhip A, not in such a manner as to cause grievous hurt to A. A draws out a pistol. Z persists in the assault. A believing in good faith that he can by no other means prevent himself from being horsewhipped, shoots Z dead. A has not committed murder, but only culpable homicide. Exception 3.—Culpable homicide is not murder if the offender, being a public servant or aiding a public servant acting for the advancement of public justice, exceeds the powers given to him by law, and causes death by doing an act which he, in good faith, believes to be lawful and necessary for the due discharge of his duty as such public servant and without ill-will towards the person whose death is caused. Exception 4.—Culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender’s having taken undue advantage or acted in a cruel or unusual manner. Explanation.—It is immaterial in such cases which party offers the provocation or commits the first assault. Exception 5.—Culpable homicide is not murder when the person whose death is caused, being above the age of eighteen years, suffers death or takes the risk of death with his own consent. Illustration. A, by instigation, voluntarily causes Z, a child to commit suicide. Here, on account of Z’s youth, he was incapable of giving consent to his own death; A has therefore abetted murder. 102. Culpable homicide by causing death of person other than person whose death was intended.—If a person, by doing anything which he intends or knows to be likely to cause death, commits culpable homicide by causing the death of any person, whose death he neither intends nor knows himself to be likely to cause, the culpable homicide committed by the offender is of the description of which it would have been if he had caused the death of the person whose death he intended or knew himself to be likely to cause.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "murder"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "103",
+          "heading": "Punishment for murder",
+          "content": "(1) Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine. (2) When a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "murder",
+              "punishment"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "105",
+          "heading": "Punishment for culpable homicide not amounting to murder",
+          "content": "Whoever commits culpable homicide not amounting to murder, shall be punished with imprisonment for life, or imprisonment of either description for a term which shall not be less than five years but which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death; or with imprisonment of either description for a term which may extend to ten years and with fine, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "amounting",
+              "culpable",
+              "homicide",
+              "murder",
+              "not",
+              "punishment"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "106",
+          "heading": "Causing death by negligence",
+          "content": "(1) Whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and if such act is done by a registered medical practitioner while performing medical procedure, he shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine. Explanation.—For the purposes of this sub-section, “registered medical practitioner” means a medical practitioner who possesses any medical qualification recognised under the National Medical Commission Act, 2019 (30 of 2019) and whose name has been entered in the National Medical Register or a State Medical Register under that Act. (2) Whoever causes death of any person by rash and negligent driving of vehicle not amounting to culpable homicide, and escapes without reporting it to a police officer or a Magistrate soon after the incident, shall be punished with imprisonment of either description of a term which may extend to ten years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "causing",
+              "death",
+              "negligence"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "109",
+          "heading": "Attempt to murder",
+          "content": "(1) Whoever does any act with such intention or knowledge, and under such circumstances that, if he by that act caused death, he would be guilty of murder, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and if hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to such punishment as is hereinbefore mentioned. (2) When any person offending under sub-section (1) is under sentence of imprisonment for life, he may, if hurt is caused, be punished with death or with imprisonment for life, which shall mean the remainder of that person’s natural life. Illustrations. (a) A shoots at Z with intention to kill him, under such circumstances that, if death ensued, A would be guilty of murder. A is liable to punishment under this section. (b) A, with the intention of causing the death of a child of tender years, exposes it in a desert place. A has committed the offence defined by this section, though the death of the child does not ensue. (c) A, intending to murder Z, buys a gun and loads it. A has not yet committed the offence. A fires the gun at Z. He has committed the offence defined in this section, and, if by such firing he wounds Z, he is liable to the punishment provided by the latter part of sub-section (1). (d) A, intending to murder Z by poison, purchases poison and mixes the same with food which remains in A’s keeping; A has not yet committed the offence defined in this section. A places the food on Z’s table or delivers it to Z’s servants to place it on Z’s table. A has committed the offence defined in this section.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "attempt",
+              "murder"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "111",
+          "heading": "Organised crime",
+          "content": "(1) Any continuing unlawful activity including kidnapping, robbery, vehicle theft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, trafficking of persons, drugs, weapons or illicit goods or services, human trafficking for prostitution or ransom, by any person or a group of persons acting in concert, singly or jointly, either as a member of an organised crime syndicate or on behalf of such syndicate, by use of violence, threat of violence, intimidation, coercion, or by any other unlawful means to obtain direct or indirect material benefit including a financial benefit, shall constitute organised crime. Explanation.—For the purposes of this sub-section,— (i) “organised crime syndicate” means a group of two or more persons who, acting either singly or jointly, as a syndicate or gang indulge in any continuing unlawful activity; (ii) “continuing unlawful activity” means an activity prohibited by law which is a cognizable offence punishable with imprisonment of three years or more, undertaken by any person, either singly or jointly, as a member of an organised crime syndicate or on behalf of such syndicate in respect of which more than one charge-sheets have been filed before a competent Court within the preceding period of ten years and that Court has taken cognizance of such offence, and includes economic offence; (iii) “economic offence” includes criminal breach of trust, forgery, counterfeiting of currency- notes, bank-notes and Government stamps, hawala transaction, mass-marketing fraud or running any scheme to defraud several persons or doing any act in any manner with a view to defraud any bank or financial institution or any other institution or organisation for obtaining monetary benefits in any form. (2) Whoever commits organised crime shall,— (a) if such offence has resulted in the death of any person, be punished with death or imprisonment for life, and shall also be liable to fine which shall not be less than ten lakh rupees; (b) in any other case, be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees. (3) Whoever abets, attempts, conspires or knowingly facilitates the commission of an organised crime, or otherwise engages in any act preparatory to an organised crime, shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees. (4) Any person who is a member of an organised crime syndicate shall be punished with imprisonment for a term which shall not be less than five years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees. (5) Whoever, intentionally, harbours or conceals any person who has committed the offence of an organised crime shall be punished with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life, and shall also be liable to fine which shall not be less than five lakh rupees: Provided that this sub-section shall not apply to any case in which the harbour or concealment is by the spouse of the offender. (6) Whoever possesses any property derived or obtained from the commission of an organised crime or proceeds of any organised crime or which has been acquired through the organised crime, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for life and shall also be liable to fine which shall not be less than two lakh rupees. (7) If any person on behalf of a member of an organised crime syndicate is, or at any time has been in possession of movable or immovable property which he cannot satisfactorily account for, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to imprisonment for ten years and shall also be liable to fine which shall not be less than one lakh rupees.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "crime",
+              "organised"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "112",
+          "heading": "Petty organised crime",
+          "content": "(1) Whoever, being a member of a group or gang, either singly or jointly, commits any act of theft, snatching, cheating, unauthorised selling of tickets, unauthorised betting or gambling, selling of public examination question papers or any other similar criminal act, is said to commit petty organised crime. Explanation.—For the purposes of this sub-section “theft” includes trick theft, theft from vehicle, dwelling house or business premises, cargo theft, pick pocketing, theft through card skimming, shoplifting and theft of Automated Teller Machine. (2) Whoever commits any petty organised crime shall be punished with imprisonment for a term which shall not be less than one year but which may extend to seven years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "crime",
+              "organised",
+              "petty"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "115",
+          "heading": "Voluntarily causing hurt",
+          "content": "(1) Whoever does any act with the intention of thereby causing hurt to any person, or with the knowledge that he is likely thereby to cause hurt to any person, and does thereby cause hurt to any person, is said “voluntarily to cause hurt”. (2) Whoever, except in the case provided for by sub-section (1) of section 122 voluntarily causes hurt, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "causing",
+              "hurt",
+              "voluntarily"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "117",
+          "heading": "Voluntarily causing grievous hurt",
+          "content": "(1) Whoever voluntarily causes hurt, if the hurt which he intends to cause or knows himself to be likely to cause is grievous hurt, and if the hurt which he causes is grievous hurt, is said “voluntarily to cause grievous hurt”. Explanation.—A person is not said voluntarily to cause grievous hurt except when he both causes grievous hurt and intends or knows himself to be likely to cause grievous hurt. But he is said voluntarily to cause grievous hurt, if intending or knowing himself to be likely to cause grievous hurt of one kind, he actually causes grievous hurt of another kind. Illustration. A, intending of knowing himself to be likely permanently to disfigure Z’s face, gives Z a blow which does not permanently disfigure Z’s face, but which causes Z to suffer severe bodily pain for the space of fifteen days. A has voluntarily caused grievous hurt. (2) Whoever, except in the case provided for by sub-section (2) of section 122, voluntarily causes grievous hurt, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (3) Whoever commits an offence under sub-section (1) and in the course of such commission causes any hurt to a person which causes that person to be in permanent disability or in persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life. (4) When a group of five or more persons acting in concert, causes grievous hurt to a person on the ground of his race, caste or community, sex, place of birth, language, personal belief or any other similar ground, each member of such group shall be guilty of the offence of causing grievous hurt, and shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "causing",
+              "grievous",
+              "hurt",
+              "voluntarily"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "118",
+          "heading": "Voluntarily causing hurt or grievous hurt by dangerous weapons or means",
+          "content": "(1) Whoever, except in the case provided for by sub-section (1) of section 122, voluntarily causes hurt by means of any instrument for shooting, stabbing or cutting, or any instrument which, used as a weapon of offence, is likely to cause death, or by means of fire or any heated substance, or by means of any poison or any corrosive substance, or by means of any explosive substance, or by means of any substance which it is deleterious to the human body to inhale, to swallow, or to receive into the blood, or by means of any animal, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine which may extend to twenty thousand rupees, or with both. (2) Whoever, except in the case provided for by sub-section (2) of section 122, voluntarily causes grievous hurt by any means referred to in sub-section (1), shall be punished with imprisonment for life, or with imprisonment of either description for a term which shall not be less than one year but which may extend to ten years, and shall also be liable to fine. 119. Voluntarily causing hurt or grievous hurt to extort property, or to constrain to an illegal act.—(1) Whoever voluntarily causes hurt for the purpose of extorting from the sufferer, or from any person interested in the sufferer, any property or valuable security, or of constraining the sufferer or any person interested in such sufferer to do anything which is illegal or which may facilitate the commission of an offence, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (2) Whoever voluntarily causes grievous hurt for any purpose referred to in sub-section (1), shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. 120. Voluntarily causing hurt or grievous hurt to extort confession, or to compel restoration of property.—(1) Whoever voluntarily causes hurt for the purpose of extorting from the sufferer or from any person interested in the sufferer, any confession or any information which may lead to the detection of an offence or misconduct, or for the purpose of constraining the sufferer or any person interested in the sufferer to restore or to cause the restoration of any property or valuable security or to satisfy any claim or demand, or to give information which may lead to the restoration of any property or valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. Illustrations. (a) A, a police officer, tortures Z in order to induce Z to confess that he committed a crime. A is guilty of an offence under this section. (b) A, a police officer, tortures B to induce him to point out where certain stolen property is deposited. A is guilty of an offence under this section. (c) A, a revenue officer, tortures Z in order to compel him to pay certain arrears of revenue due from Z. A is guilty of an offence under this section. (2) Whoever voluntarily causes grievous hurt for any purpose referred to in sub-section (1), shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "causing",
+              "dangerous",
+              "grievous",
+              "hurt",
+              "means",
+              "voluntarily"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "137",
+          "heading": "Kidnapping",
+          "content": "(1) Kidnapping is of two kinds: kidnapping from India, and kidnapping from lawful guardianship— (a) whoever conveys any person beyond the limits of India without the consent of that person, or of some person legally authorised to consent on behalf of that person, is said to kidnap that person from India; (b) whoever takes or entices any child or any person of unsound mind, out of the keeping of the lawful guardian of such child or person of unsound mind, without the consent of such guardian, is said to kidnap such child or person from lawful guardianship. Explanation.—The words “lawful guardian” in this clause include any person lawfully entrusted with the care or custody of such child or other person. Exception.—This clause does not extend to the act of any person who in good faith believes himself to be the father of an illegitimate child, or who in good faith believes himself to be entitled to the lawful custody of such child, unless such act is committed for an immoral or unlawful purpose. (2) Whoever kidnaps any person from India or from lawful guardianship shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "kidnapping"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "152",
+          "heading": "Act endangering sovereignty, unity and integrity of India",
+          "content": "Whoever, purposely or knowingly, by words, either spoken or written, or by signs, or by visible representation, or by electronic communication or by use of financial mean, or otherwise, excites or attempts to excite, secession or armed rebellion or subversive activities, or encourages feelings of separatist activities or endangers sovereignty or unity and integrity of India; or indulges in or commits any such act shall be punished with imprisonment for life or with imprisonment which may extend to seven years, and shall also be liable to fine. Explanation.—Comments expressing disapprobation of the measures, or administrative or other action of the Government with a view to obtain their alteration by lawful means without exciting or attempting to excite the activities referred to in this section do not constitute an offence under this section. 153. Waging war against Government of any foreign State at peace with Government of India.—Whoever wages war against the Government of any foreign State at peace with the Government of India or attempts to wage such war, or abets the waging of such war, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment of either description for a term which may extend to seven years, to which fine may be added, or with fine. 154. Committing depredation on territories of foreign State at peace with Government of India.—Whoever commits depredation, or makes preparations to commit depredation, on the territories of any foreign State at peace with the Government of India, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine and to forfeiture of any property used or intended to be used in committing such depredation, or acquired by such depredation.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "act",
+              "endangering",
+              "india",
+              "integrity",
+              "sovereignty",
+              "unity"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "189",
+          "heading": "Unlawful assembly",
+          "content": "(1) An assembly of five or more persons is designated an “unlawful assembly”, if the common object of the persons composing that assembly is— (a) to overawe by criminal force, or show of criminal force, the Central Government or any State Government or Parliament or the Legislature of any State, or any public servant in the exercise of the lawful power of such public servant; or (b) to resist the execution of any law, or of any legal process; or (c) to commit any mischief or criminal trespass, or other offence; or (d) by means of criminal force, or show of criminal force, to any person, to take or obtain possession of any property, or to deprive any person of the enjoyment of a right of way, or of the use of water or other incorporeal right of which he is in possession or enjoyment, or to enforce any right or supposed right; or (e) by means of criminal force, or show of criminal force, to compel any person to do what he is not legally bound to do, or to omit to do what he is legally entitled to do. Explanation.—An assembly which was not unlawful when it assembled, may subsequently become an unlawful assembly. (2) Whoever, being aware of facts which render any assembly an unlawful assembly, intentionally joins that assembly, or continues in it, is said to be a member of an unlawful assembly and such member shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (3) Whoever joins or continues in an unlawful assembly, knowing that such unlawful assembly has been commanded in the manner prescribed by law to disperse, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (4) Whoever, being armed with any deadly weapon, or with anything which, used as a weapon of offence, is likely to cause death, is a member of an unlawful assembly, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (5) Whoever knowingly joins or continues in any assembly of five or more persons likely to cause a disturbance of the public peace, after such assembly has been lawfully commanded to disperse, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. Explanation.—If the assembly is an unlawful assembly within the meaning of sub-section (1), the offender shall be punishable under sub-section (3). (6) Whoever hires or engages, or employs, or promotes, or connives at the hiring, engagement or employment of any person to join or become a member of any unlawful assembly, shall be punishable as a member of such unlawful assembly, and for any offence which may be committed by any such person as a member of such unlawful assembly in pursuance of such hiring, engagement or employment, in the same manner as if he had been a member of such unlawful assembly, or himself had committed such offence. (7) Whoever harbours, receives or assembles, in any house or premises in his occupation or charge, or under his control any persons knowing that such persons have been hired, engaged or employed, or are about to be hired, engaged or employed, to join or become members of an unlawful assembly, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (8) Whoever is engaged, or hired, or offers or attempts to be hired or engaged, to do or assist in doing any of the acts specified in sub-section (1), shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (9) Whoever, being so engaged or hired as referred to in sub-section (8), goes armed, or engages or offers to go armed, with any deadly weapon or with anything which used as a weapon of offence is likely to cause death, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. 190. Every member of unlawful assembly guilty of offence committed in prosecution of common object.—If an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "assembly",
+              "unlawful"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "190",
+          "heading": "Every member of unlawful assembly guilty of offence committed in prosecution of common object",
+          "content": "If an offence is committed by any member of an unlawful assembly in prosecution of the common object of that assembly, or such as the members of that assembly knew to be likely to be committed in prosecution of that object, every person who, at the time of the committing of that offence, is a member of the same assembly, is guilty of that offence.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "assembly",
+              "committed",
+              "common",
+              "every",
+              "guilty",
+              "member"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "303",
+          "heading": "Theft",
+          "content": "(1) Whoever, intending to take dishonestly any movable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to commit theft. Explanation 1.—A thing so long as it is attached to the earth, not being movable property, is not the subject of theft; but it becomes capable of being the subject of theft as soon as it is severed from the earth. Explanation 2.—A moving effected by the same act which affects the severance may be a theft. Explanation 3.—A person is said to cause a thing to move by removing an obstacle which prevented it from moving or by separating it from any other thing, as well as by actually moving it. Explanation 4.—A person, who by any means causes an animal to move, is said to move that animal, and to move everything which, in consequence of the motion so caused, is moved by that animal. Explanation 5.—The consent mentioned in this section may be express or implied, and may be given either by the person in possession, or by any person having for that purpose authority either express or implied. Illustrations. (a) A cuts down a tree on Z’s ground, with the intention of dishonestly taking the tree out of Z’s possession without Z’s consent. Here, as soon as A has severed the tree in order to such taking, he has committed theft. (b) A puts a bait for dogs in his pocket, and thus induces Z’s dog to follow it. Here, if A’s intention be dishonestly to take the dog out of Z’s possession without Z’s consent. A has committed theft as soon as Z’s dog has begun to follow A. (c) A meets a bullock carrying a box of treasure. He drives the bullock in a certain direction, in order that he may dishonestly take the treasure. As soon as the bullock begins to move, A has committed theft of the treasure. (d) A being Z’s servant, and entrusted by Z with the care of Z’s plate, dishonestly runs away with the plate, without Z’s consent. A has committed theft. (e) Z, going on a journey, entrusts his plate to A, the keeper of a warehouse, till Z shall return. A carries the plate to a goldsmith and sells it. Here the plate was not in Z’s possession. It could not therefore be taken out of Z’s possession, and A has not committed theft, though he may have committed criminal breach of trust. (f) A finds a ring belonging to Z on a table in the house which Z occupies. Here the ring is in Z’s possession, and if A dishonestly removes it, A commits theft. (g) A finds a ring lying on the highroad, not in the possession of any person. A, by taking it, commits no theft, though he may commit criminal misappropriation of property. (h) A sees a ring belonging to Z lying on a table in Z’s house. Not venturing to misappropriate the ring immediately for fear of search and detection, A hides the ring in a place where it is highly improbable that it will ever be found by Z, with the intention of taking the ring from the hiding place and selling it when the loss is forgotten. Here A, at the time of first moving the ring, commits theft. (i) A delivers his watch to Z, a jeweler, to be regulated. Z carries it to his shop. A, not owing to the jeweler any debt for which the jeweler might lawfully detain the watch as a security, enters the shop openly, takes his watch by force out of Z’s hand, and carries it away. Here A, though he may have committed criminal trespass and assault, has not committed theft, in as much as what he did was not done dishonestly. (j) If A owes money to Z for repairing the watch, and if Z retains the watch lawfully as a security for the debt, and A takes the watch out of Z’s possession, with the intention of depriving Z of the property as a security for his debt, he commits theft, in as much as he takes it dishonestly. (k) Again, if A, having pawned his watch to Z, takes it out of Z’s possession without Z’s consent, not having paid what he borrowed on the watch, he commits theft, though the watch is his own property in as much as he takes it dishonestly. (l) A takes an article belonging to Z out of Z’s possession without Z’s consent, with the intention of keeping it until he obtains money from Z as a reward for its restoration. Here A takes dishonestly; A has therefore committed theft. (m) A, being on friendly terms with Z, goes into Z’s library in Z’s absence, and takes away a book without Z’s express consent for the purpose merely of reading it, and with the intention of returning it. Here, it is probable that A may have conceived that he had Z’s implied consent to use Z’s book. If this was A’s impression, A has not committed theft. (n) A asks charity from Z’s wife. She gives A money, food and clothes, which A knows to belong to Z her husband. Here it is probable that A may conceive that Z’s wife is authorised to give away alms. If this was A’s impression, A has not committed theft. (o) A is the paramour of Z’s wife. She gives a valuable property, which A knows to belong to her husband Z, and to be such property as she has no authority from Z to give. If A takes the property dishonestly, he commits theft. (p) A, in good faith, believing property belonging to Z to be A’s own property, takes that property out of Z’s possession. Here, as A does not take dishonestly, he does not commit theft. (2) Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine: Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "theft"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "309",
+          "heading": "Robbery",
+          "content": "(1) In all robbery there is either theft or extortion. (2) Theft is robbery if, in order to the committing of the theft, or in committing the theft, or in carrying away or attempting to carry away property obtained by the theft, the offender, for that end voluntarily causes or attempts to cause to any person death or hurt or wrongful restraint, or fear of instant death or of instant hurt, or of instant wrongful restraint. (3) Extortion is robbery if the offender, at the time of committing the extortion, is in the presence of the person put in fear, and commits the extortion by putting that person in fear of instant death, of instant hurt, or of instant wrongful restraint to that person or to some other person, and, by so putting in fear, induces the person so put in fear then and there to deliver up the thing extorted. Explanation.—The offender is said to be present if he is sufficiently near to put the other person in fear of instant death, of instant hurt, or of instant wrongful restraint. Illustrations. (a) A holds Z down, and fraudulently takes Z’s money and jewels from Z’s clothes, without Z’s consent. Here A has committed theft, and, in order to the committing of that theft, has voluntarily caused wrongful restraint to Z. A has therefore committed robbery. (b) A meets Z on the high road, shows a pistol, and demands Z’s purse. Z, in consequence, surrenders his purse. Here A has extorted the purse from Z by putting him in fear of instant hurt, and being at the time of committing the extortion in his presence. A has therefore committed robbery. (c) A meets Z and Z’s child on the high road. A takes the child, and threatens to fling it down a precipice, unless Z delivers his purse. Z, in consequence, delivers his purse. Here A has extorted the purse from Z, by causing Z to be in fear of instant hurt to the child who is there present. A has therefore committed robbery on Z. (d) A obtains property from Z by saying—“Your child is in the hands of my gang, and will be put to death unless you send us ten thousand rupees”. This is extortion, and punishable as such; but it is not robbery, unless Z is put in fear of the instant death of his child. (4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years. (5) Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. (6) If any person, in committing or in attempting to commit robbery, voluntarily causes hurt, such person, and any other person jointly concerned in committing or attempting to commit such robbery, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "robbery"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "316",
+          "heading": "Criminal breach of trust",
+          "content": "(1) Whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to his own use that property, or dishonestly uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be discharged, or of any legal contract, express or implied, which he has made touching the discharge of such trust, or wilfully suffers any other person so to do, commits criminal breach of trust. Explanation 1.—A person, being an employer of an establishment whether exempted under section 17 of the Employees’ Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952) or not who deducts the employee’s contribution from the wages payable to the employee for credit to a Provident Fund or Family Pension Fund established by any law for the time being in force, shall be deemed to have been entrusted with the amount of the contribution so deducted by him and if he makes default in the payment of such contribution to the said Fund in violation of the said law, shall be deemed to have dishonestly used the amount of the said contribution in violation of a direction of law as aforesaid. Explanation 2.—A person, being an employer, who deducts the employees’ contribution from the wages payable to the employee for credit to the Employees’ State Insurance Fund held and administered by the Employees’ State Insurance Corporation established under the Employees’ State Insurance Act, 1948 (34 of 1948) shall be deemed to have been entrusted with the amount of the contribution so deducted by him and if he makes default in the payment of such contribution to the said Fund in violation of the said Act, shall be deemed to have dishonestly used the amount of the said contribution in violation of a direction of law as aforesaid. Illustrations. (a) A, being executor to the will of a deceased person, dishonestly disobeys the law which directs him to divide the effects according to the will, and appropriates them to his own use. A has committed criminal breach of trust. (b) A is a warehouse-keeper Z going on a journey, entrusts his furniture to A, under a contract that it shall be returned on payment of a stipulated sum for warehouse room. A dishonestly sells the goods. A has committed criminal breach of trust. (c) A, residing in Kolkata, is agent for Z, residing at Delhi. There is an express or implied contract between A and Z, that all sums remitted by Z to A shall be invested by A, according to Z’s direction. Z remits one lakh of rupees to A, with directions to A to invest the same in Company’s paper. A dishonestly disobeys the directions and employs the money in his own business. A has committed criminal breach of trust. (d) But if A, in illustration (c), not dishonestly but in good faith, believing that it will be more for Z’s advantage to hold shares in the Bank of Bengal, disobeys Z’s directions, and buys shares in the Bank of Bengal, for Z, instead of buying Company’s paper, here, though Z should suffer loss, and should be entitled to bring a civil action against A, on account of that loss, yet A, not having acted dishonestly, has not committed criminal breach of trust. (e) A, a revenue-officer, is entrusted with public money and is either directed by law, or bound by a contract, express or implied, with the Government, to pay into a certain treasury all the public money which he holds. A dishonestly appropriates the money. A has committed criminal breach of trust. (f) A, a carrier, is entrusted by Z with property to be carried by land or by water. A dishonestly misappropriates the property. A has committed criminal breach of trust. (2) Whoever commits criminal breach of trust shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (3) Whoever, being entrusted with property as a carrier, wharfinger or warehouse-keeper, commits criminal breach of trust in respect of such property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (4) Whoever, being a clerk or servant or employed as a clerk or servant, and being in any manner entrusted in such capacity with property, or with any dominion over property, commits criminal breach of trust in respect of that property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (5) Whoever, being in any manner entrusted with property, or with any dominion over property in his capacity of a public servant or in the way of his business as a banker, merchant, factor, broker, attorney or agent commits criminal breach of trust in respect of that property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "breach",
+              "criminal",
+              "trust"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "318",
+          "heading": "Cheating",
+          "content": "(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat. Explanation.—A dishonest concealment of facts is a deception within the meaning of this section. Illustrations. (a) A, by falsely pretending to be in the Civil Service, intentionally deceives Z, and thus dishonestly induces Z to let him have on credit goods for which he does not mean to pay. A cheats. (b) A, by putting a counterfeit mark on an article, intentionally deceives Z into a belief that this article was made by a certain celebrated manufacturer, and thus dishonestly induces Z to buy and pay for the article. A cheats. (c) A, by exhibiting to Z a false sample of an article intentionally deceives Z into believing that the article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A cheats. (d) A, by tendering in payment for an article a bill on a house with which A keeps no money, and by which A expects that the bill will be dishonoured, intentionally deceives Z, and thereby dishonestly induces Z to deliver the article, intending not to pay for it. A cheats. (e) A, by pledging as diamonds articles which he knows are not diamonds, intentionally deceives Z, and thereby dishonestly induces Z to lend money. A cheats. (f) A intentionally deceives Z into a belief that A means to repay any money that Z may lend to him and thereby dishonestly induces Z to lend him money, A not intending to repay it. A cheats. (g) A intentionally deceives Z into a belief that A means to deliver to Z a certain quantity of indigo plant which he does not intend to deliver, and thereby dishonestly induces Z to advance money upon the faith of such delivery. A cheats; but if A, at the time of obtaining the money, intends to deliver the indigo plant, and afterwards breaks his contract and does not deliver it, he does not cheat, but is liable only to a civil action for breach of contract. (h) A intentionally deceives Z into a belief that A has performed A’s part of a contract made with Z, which he has not performed, and thereby dishonestly induces Z to pay money. A cheats. (i) A sells and conveys an estate to B. A, knowing that in consequence of such sale he has no right to the property, sells or mortgages the same to Z, without disclosing the fact of the previous sale and conveyance to B, and receives the purchase or mortgage money from Z. A cheats. (2) Whoever cheats shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. (3) Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound, either by law, or by a legal contract, to protect, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (4) Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "cheating"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "319",
+          "heading": "Cheating by personation",
+          "content": "(1) A person is said to cheat by personation if he cheats by pretending to be some other person, or by knowingly substituting one person for or another, or representing that he or any other person is a person other than he or such other person really is. Explanation.—The offence is committed whether the individual personated is a real or imaginary person. Illustrations. (a) A cheats by pretending to be a certain rich banker of the same name. A cheats by personation. (b) A cheats by pretending to be B, a person who is deceased. A cheats by personation. (2) Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. Of fraudulent deeds and dispositions of property 320. Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors.—Whoever dishonestly or fraudulently removes, conceals or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "cheating",
+              "personation"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "336",
+          "heading": "Forgery",
+          "content": "(1) Whoever makes any false document or false electronic record or part of a document or electronic record, with intent to cause damage or injury, to the public or to any person, or to support any claim or title, or to cause any person to part with property, or to enter into any express or implied contract, or with intent to commit fraud or that fraud may be committed, commits forgery. (2) Whoever commits forgery shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (3) Whoever commits forgery, intending that the document or electronic record forged shall be used for the purpose of cheating, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (4) Whoever commits forgery, intending that the document or electronic record forged shall harm the reputation of any party, or knowing that it is likely to be used for that purpose, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "forgery"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "351",
+          "heading": "Criminal intimidation",
+          "content": "(1) Whoever threatens another by any means, with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation. Explanation.—A threat to injure the reputation of any deceased person in whom the person threatened is interested, is within this section. Illustration. A, for the purpose of inducing B to resist from prosecuting a civil suit, threatens to burn B’s house. A is guilty of criminal intimidation. (2) Whoever commits the offence of criminal intimidation shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (3) Whoever commits the offence of criminal intimidation by threatening to cause death or grievous hurt, or to cause the destruction of any property by fire, or to cause an offence punishable with death or imprisonment for life, or with imprisonment for a term which may extend to seven years, or to impute unchastity to a woman, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. (4) Whoever commits the offence of criminal intimidation by an anonymous communication, or having taken precaution to conceal the name or abode of the person from whom the threat comes, shall be punished with imprisonment of either description for a term which may extend to two years, in addition to the punishment provided for the offence under sub-section (1).",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "criminal",
+              "intimidation"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "352",
+          "heading": "Intentional insult with intent to provoke breach of peace",
+          "content": "Whoever intentionally insults in any manner, and thereby gives provocation to any person, intending or knowing it to be likely that such provocation will cause him to break the public peace, or to commit any other offence, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "breach",
+              "insult",
+              "intent",
+              "intentional",
+              "peace",
+              "provoke"
+            ]
+          }
+        },
+        {
+          "act_code": "BNS_2023",
+          "act_name": "The Bharatiya Nyaya Sanhita, 2023",
+          "section_number": "356",
+          "heading": "Defamation",
+          "content": "(1) Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes in any manner, any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, is said, except in the cases hereinafter excepted, to defame that person. Explanation 1.—It may amount to defamation to impute anything to a deceased person, if the imputation would harm the reputation of that person if living, and is intended to be hurtful to the feelings of his family or other near relatives. Explanation 2.—It may amount to defamation to make an imputation concerning a company or an association or collection of persons as such. Explanation 3.—An imputation in the form of an alternative or expressed ironically, may amount to defamation. Explanation 4.—No imputation is said to harm a person’s reputation, unless that imputation directly or indirectly, in the estimation of others, lowers the moral or intellectual character of that person, or lowers the character of that person in respect of his caste or of his calling, or lowers the credit of that person, or causes it to be believed that the body of that person is in a loathsome state, or in a state generally considered as disgraceful. Illustrations. (a) A says—“Z is an honest man; he never stole B’s watch”; intending to cause it to be believed that Z did steal B’s watch. This is defamation, unless it falls within one of the exceptions. (b) A is asked who stole B’s watch. A points to Z, intending to cause it to be believed that Z stole B’s watch. This is defamation, unless it falls within one of the exceptions. (c) A draws a picture of Z running away with B’s watch, intending it to be believed that Z stole B’s watch. This is defamation, unless it falls within one of the exceptions. Exception 1.—It is not defamation to impute anything which is true concerning any person, if it be for the public good that the imputation should be made or published. Whether or not it is for the public good is a question of fact. Exception 2.—It is not defamation to express in good faith any opinion whatever respecting the conduct of a public servant in the discharge of his public functions, or respecting his character, so far as his character appears in that conduct, and no further. Exception 3.—It is not defamation to express in good faith any opinion whatever respecting the conduct of any person touching any public question, and respecting his character, so far as his character appears in that conduct, and no further. Illustration. It is not defamation in A to express in good faith any opinion whatever respecting Z’s conduct in petitioning Government on a public question, in signing a requisition for a meeting on a public question, in presiding or attending at such meeting, in forming or joining any society which invites the public support, in voting or canvassing for a particular candidate for any situation in the efficient discharge of the duties of which the public is interested. Exception 4.—It is not defamation to publish substantially true report of the proceedings of a Court, or of the result of any such proceedings. Explanation.—A Magistrate or other officer holding an inquiry in open Court preliminary to a trial in a Court, is a Court within the meaning of the above section. Exception 5.—It is not defamation to express in good faith any opinion whatever respecting the merits of any case, civil or criminal, which has been decided by a Court, or respecting the conduct of any person as a party, witness or agent, in any such case, or respecting the character of such person, as far as his character appears in that conduct, and no further. Illustrations. (a) A says—“I think Z’s evidence on that trial is so contradictory that he must be stupid or dishonest”. A is within this exception if he says this in good faith, in as much as the opinion which he expresses respects Z’s character as it appears in Z’s conduct as a witness, and no further. (b) But if A says—“I do not believe what Z asserted at that trial because I know him to be a man without veracity”; A is not within this exception, in as much as the opinion which expresses of Z’s character, is an opinion not founded on Z’s conduct as a witness. Exception 6.—It is not defamation to express in good faith any opinion respecting the merits of any performance which its author has submitted to the judgment of the public, or respecting the character of the author so far as his character appears in such performance, and no further. Explanation.—A performance may be submitted to the judgment of the public expressly or by acts on the part of the author which imply such submission to the judgment of the public. Illustrations. (a) A person who publishes a book, submits that book to the judgment of the public. (b) A person who makes a speech in public, submits that speech to the judgment of the public. (c) An actor or singer who appears on a public stage, submits his acting or singing to the judgment of the public. (d) A says of a book published by Z—“Z’s book is foolish; Z must be a weak man. Z’s book is indecent; Z must be a man of impure mind”. A is within the exception, if he says this in good faith, in as much as the opinion which he expresses of Z respects Z’s character only so far as it appears in Z’s book, and no further. (e) But if A says “I am not surprised that Z’s book is foolish and indecent, for he is a weak man and a libertine”. A is not within this exception, in as much as the opinion which he expresses of Z’s character is an opinion not founded on Z’s book. Exception 7.—It is not defamation in a person having over another any authority, either conferred by law or arising out of a lawful contract made with that other, to pass in good faith any censure on the conduct of that other in matters to which such lawful authority relates. Illustration. A Judge censuring in good faith the conduct of a witness, or of an officer of the Court; a head of a department censuring in good faith those who are under his orders, a parent censuring in good faith a child in the presence of other children; a school master, whose authority is derived from a parent, censuring in good faith a pupil in the presence of other pupils; a master censuring a servant in good faith for remissness in service; a banker censuring in good faith the cashier of his bank for the conduct of such cashier as such cashier are within this exception. Exception 8.—It is not defamation to prefer in good faith an accusation against any person to any of those who have lawful authority over that person with respect to the subject-matter of accusation. Illustration. If A in good faith accuses Z before a Magistrate; if A in good faith complains of the conduct of Z, a servant, to Z’s master; if A in good faith complains of the conduct of Z, a child, to Z’s father, A is within this exception. Exception 9.—It is not defamation to make an imputation on the character of another provided that the imputation be made in good faith for the protection of the interests of the person making it, or of any other person, or for the public good. Illustrations. (a) A, a shopkeeper, says to B, who manages his business—“Sell nothing to Z unless he pays you ready money, for I have no opinion of his honesty”. A is within the exception, if he has made this imputation on Z in good faith for the protection of his own interests. (b) A, a Magistrate, in making a report to his own superior officer, casts an imputation on the character of Z. Here, if the imputation is made in good faith, and for the public good, A is within the exception. Exception 10.—It is not defamation to convey a caution, in good faith, to one person against another, provided that such caution be intended for the good of the person to whom it is conveyed, or of some person in whom that person is interested, or for the public good. (2) Whoever defames another shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both, or with community service. (3) Whoever prints or engraves any matter, knowing or having good reason to believe that such matter is defamatory of any person, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both. (4) Whoever sells or offers for sale any printed or engraved substance containing defamatory matter, knowing that it contains such matter, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content",
+            "tags": [
+              "defamation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "act_code": "BNSS_2023",
+      "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+      "records": [
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "2",
+          "heading": "Definitions",
+          "content": "(1) In this Sanhita, unless the context otherwise requires,— (a) “audio-video electronic” means shall include use of any communication device for the purposes of video conferencing, recording of processes of identification, search and seizure or evidence, transmission of electronic communication and for such other purposes and by such other means as the State Government may, by rules provide; (b) “bail” means release of a person accused of or suspected of commission of an offence from the custody of law upon certain conditions imposed by an officer or Court on execution by such person of a bond or a bail bond; (c) “bailable offence” means an offence which is shown as bailable in the First Schedule, or which is made bailable by any other law for the time being in force; and “non-bailable offence” means any other offence; (d) “bail bond” means an undertaking for release with surety; (e) “bond” means a personal bond or an undertaking for release without surety; (f) “charge” includes any head of charge when the charge contains more heads than one; 1. 1st July, 2024, [except the provisions of the entry relation to Section 106(2) in the first Schedule], vide notification No. S.O. 848(E), dated, 23rd day of February, 2024, see Gazette of India, Extraordinary, Part II, sec. 3(ii). (g) “cognizable offence” means an offence for which, and \"cognizable case\" means a case in which, a police officer may, in accordance with the First Schedule or under any other law for the time being in force, arrest without warrant; (h) “complaint” means any allegation made orally or in writing to a Magistrate, with a view to his taking action under this Sanhita, that some person, whether known or unknown, has committed an offence, but does not include a police report. Explanation.—A report made by a police officer in a case which discloses, after investigation, the commission of a non-cognizable offence shall be deemed to be a complaint; and the police officer by whom such report is made shall be deemed to be the complainant; (i) “electronic communication” means the communication of any written, verbal, pictorial information or video content transmitted or transferred (whether from one person to another or from one device to another or from a person to a device or from a device to a person) by means of an electronic device including a telephone, mobile phone, or other wireless telecommunication device, or a computer, or audio-video player or camera or any other electronic device or electronic form as may be specified by notification, by the Central Government; (j) “High Court” means,— (i) in relation to any State, the High Court for that State; (ii) in relation to a Union territory to which the jurisdiction of the High Court for a State has been extended by law, that High Court; (iii) in relation to any other Union territory, the highest Court of criminal appeal for that territory other than the Supreme Court of India; (k) “inquiry” means every inquiry, other than a trial, conducted under this Sanhita by a Magistrate or Court; (l) “investigation” includes all the proceedings under this Sanhita for the collection of evidence conducted by a police officer or by any person (other than a Magistrate) who is authorised by a Magistrate in this behalf. Explanation.—Where any of the provisions of a special Act are inconsistent with the provisions of this Sanhita, the provisions of the special Act shall prevail; (m) “judicial proceeding” includes any proceeding in the course of which evidence is or may be legally taken on oath; (n) “local jurisdiction”, in relation to a Court or Magistrate, means the local area within which the Court or Magistrate may exercise all or any of its or his powers under this Sanhita and such local area may comprise the whole of the State, or any part of the State, as the State Government may, by notification, specify; (o) “non-cognizable offence” means an offence for which, and “non-cognizable case” means a case in which, a police officer has no authority to arrest without warrant; (p) “notification” means a notification published in the Official Gazette; (q) “offence” means any act or omission made punishable by any law for the time being in force and includes any act in respect of which a complaint may be made under section 20 of the Cattle Trespass Act, 1871 (1 of 1871); (r) “officer in charge of a police station” includes, when the officer in charge of the police station is absent from the station-house or unable from illness or other cause to perform his duties, the police officer present at the station-house who is next in rank to such officer and is above the rank of constable or, when the State Government so directs, any other police officer so present; (s) “place” includes a house, building, tent, vehicle and vessel; (t) “police report” means a report forwarded by a police officer to a Magistrate under sub-section (3) of section 193; (u) “police station” means any post or place declared generally or specially by the State Government, to be a police station, and includes any local area specified by the State Government in this behalf; (v) “Public Prosecutor” means any person appointed under section 18, and includes any person acting under the directions of a Public Prosecutor; (w) “sub-division” means a sub-division of a district; (x) “summons-case” means a case relating to an offence, and not being a warrant-case; (y) “victim” means a person who has suffered any loss or injury caused by reason of the act or omission of the accused person and includes the guardian or legal heir of such victim; (z) “warrant-case” means a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years. (2) Words and expressions used herein and not defined but defined in the Information Technology Act, 2000 (2 of 2000) and the Bharatiya Nyaya Sanhita, 2023 shall have the meanings respectively assigned to them in that Act and Sanhita.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "definitions"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "35",
+          "heading": "When police may arrest without warrant",
+          "content": "(1) Any police officer may without an order from a Magistrate and without a warrant, arrest any person— (a) who commits, in the presence of a police officer, a cognizable offence; or (b) against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists that he has committed a cognizable offence punishable with imprisonment for a term which may be less than seven years or which may extend to seven years whether with or without fine, if the following conditions are satisfied, namely:— (i) the police officer has reason to believe on the basis of such complaint, information, or suspicion that such person has committed the said offence; (ii) the police officer is satisfied that such arrest is necessary— (a) to prevent such person from committing any further offence; or (b) for proper investigation of the offence; or (c) to prevent such person from causing the evidence of the offence to disappear or tampering with such evidence in any manner; or (d) to prevent such person from making any inducement, threat or promise to any person acquainted with the facts of the case so as to dissuade him from disclosing such facts to the Court or to the police officer; or (e) as unless such person is arrested, his presence in the Court whenever required cannot be ensured, and the police officer shall record while making such arrest, his reasons in writing: Provided that a police officer shall, in all cases where the arrest of a person is not required under the provisions of this sub-section, record the reasons in writing for not making the arrest; or (c) against whom credible information has been received that he has committed a cognizable offence punishable with imprisonment for a term which may extend to more than seven years whether with or without fine or with death sentence and the police officer has reason to believe on the basis of that information that such person has committed the said offence; or (d) who has been proclaimed as an offender either under this Sanhita or by order of the State Government; or (e) in whose possession anything is found which may reasonably be suspected to be stolen property and who may reasonably be suspected of having committed an offence with reference to such thing; or (f) who obstructs a police officer while in the execution of his duty, or who has escaped, or attempts to escape, from lawful custody; or (g) who is reasonably suspected of being a deserter from any of the Armed Forces of the Union; or (h) who has been concerned in, or against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists, of his having been concerned in, any act committed at any place out of India which, if committed in India, would have been punishable as an offence, and for which he is, under any law relating to extradition, or otherwise, liable to be apprehended or detained in custody in India; or (i) who, being a released convict, commits a breach of any rule made under sub-section (5) of section 394; or (j) for whose arrest any requisition, whether written or oral, has been received from another police officer, provided that the requisition specifies the person to be arrested and the offence or other cause for which the arrest is to be made and it appears therefrom that the person might lawfully be arrested without a warrant by the officer who issued the requisition. (2) Subject to the provisions of section 39, no person concerned in a non-cognizable offence or against whom a complaint has been made or credible information has been received or reasonable suspicion exists of his having so concerned, shall be arrested except under a warrant or order of a Magistrate. (3) The police officer shall, in all cases where the arrest of a person is not required under sub-section (1) issue a notice directing the person against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists that he has committed a cognizable offence, to appear before him or at such other place as may be specified in the notice. (4) Where such a notice is issued to any person, it shall be the duty of that person to comply with the terms of the notice. (5) Where such person complies and continues to comply with the notice, he shall not be arrested in respect of the offence referred to in the notice unless, for reasons to be recorded, the police officer is of the opinion that he ought to be arrested. (6) Where such person, at any time, fails to comply with the terms of the notice or is unwilling to identify himself, the police officer may, subject to such orders as may have been passed by a competent Court in this behalf, arrest him for the offence mentioned in the notice. (7) No arrest shall be made without prior permission of an officer not below the rank of Deputy Superintendent of Police in case of an offence which is punishable for imprisonment of less than three years and such person is infirm or is above sixty years of age.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "arrest",
+              "may",
+              "police",
+              "warrant",
+              "when",
+              "without"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "36",
+          "heading": "Procedure of arrest and duties of officer making arrest",
+          "content": "Every police officer while making an arrest shall— (a) bear an accurate, visible and clear identification of his name which will facilitate easy identification; (b) prepare a memorandum of arrest which shall be— (i) attested by at least one witness, who is a member of the family of the person arrested or a respectable member of the locality where the arrest is made; (ii) countersigned by the person arrested; and (c) inform the person arrested, unless the memorandum is attested by a member of his family, that he has a right to have a relative or a friend or any other person named by him to be informed of his arrest.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "arrest",
+              "duties",
+              "making",
+              "officer",
+              "procedure"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "47",
+          "heading": "Person arrested to be informed of grounds of arrest and of right to bail",
+          "content": "(1) Every police officer or other person arresting any person without warrant shall forthwith communicate to him full particulars of the offence for which he is arrested or other grounds for such arrest. (2) Where a police officer arrests without warrant any person other than a person accused of a non- bailable offence, he shall inform the person arrested that he is entitled to be released on bail and that he may arrange for sureties on his behalf.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "arrest",
+              "arrested",
+              "bail",
+              "grounds",
+              "informed",
+              "person"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "58",
+          "heading": "Person arrested not to be detained more than twenty-four hours",
+          "content": "No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under section 187, exceed twenty-four hours exclusive of the time necessary for the journey from the place of arrest to the Magistrate's Court, whether having jurisdiction or not.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "arrested",
+              "detained",
+              "four",
+              "hours",
+              "more",
+              "not"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "105",
+          "heading": "Recording of search and seizure through audio-video electronic means",
+          "content": "The process of conducting search of a place or taking possession of any property, article or thing under this Chapter or under section 185, including preparation of the list of all things seized in the course of such search and seizure and signing of such list by witnesses, shall be recorded through any audio-video electronic means preferably mobile phone and the police officer shall without delay forward such recording to the District Magistrate, Sub-divisional Magistrate or Judicial Magistrate of the first class.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "audio",
+              "electronic",
+              "means",
+              "recording",
+              "search",
+              "seizure"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "173",
+          "heading": "Information in cognizable cases",
+          "content": "(1) Every information relating to the commission of a cognizable offence, irrespective of the area where the offence is committed, may be given orally or by electronic communication to an officer in charge of a police station, and if given— (i) orally, it shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing as aforesaid, shall be signed by the person giving it; (ii) by electronic communication, it shall be taken on record by him on being signed within three days by the person giving it, and the substance thereof shall be entered in a book to be kept by such officer in such form as the State Government may by rules prescribe in this behalf: Provided that if the information is given by the woman against whom an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023 is alleged to have been committed or attempted, then such information shall be recorded, by a woman police officer or any woman officer: Provided further that— (a) in the event that the person against whom an offence under section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023 is alleged to have been committed or attempted, is temporarily or permanently mentally or physically disabled, then such information shall be recorded by a police officer, at the residence of the person seeking to report such offence or at a convenient place of such person's choice, in the presence of an interpreter or a special educator, as the case may be; (b) the recording of such information shall be videographed; (c) the police officer shall get the statement of the person recorded by a Magistrate under clause (a) of sub-section (6) of section 183 as soon as possible. (2) A copy of the information as recorded under sub-section (1) shall be given forthwith, free of cost, to the informant or the victim. (3) Without prejudice to the provisions contained in section 175, on receipt of information relating to the commission of any cognizable offence, which is made punishable for three years or more but less than seven years, the officer in charge of the police station may with the prior permission from an officer not below the rank of Deputy Superintendent of Police, considering the nature and gravity of the offence,— (i) proceed to conduct preliminary enquiry to ascertain whether there exists a prima facie case for proceeding in the matter within a period of fourteen days; or (ii) proceed with investigation when there exists a prima facie case. (4) Any person aggrieved by a refusal on the part of an officer in charge of a police station to record the information referred to in sub-section (1), may send the substance of such information, in writing and by post, to the Superintendent of Police concerned who, if satisfied that such information discloses the commission of a cognizable offence, shall either investigate the case himself or direct an investigation to be made by any police officer subordinate to him, in the manner provided by this Sanhita, and such officer shall have all the powers of an officer in charge of the police station in relation to that offence failing which such aggrieved person may make an application to the Magistrate.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "cases",
+              "cognizable",
+              "information"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "176",
+          "heading": "Procedure for investigation",
+          "content": "(1) If, from information received or otherwise, an officer in charge of a police station has reason to suspect the commission of an offence which he is empowered under section 175 to investigate, he shall forthwith send a report of the same to a Magistrate empowered to take cognizance of such offence upon a police report and shall proceed in person, or shall depute one of his subordinate officers not being below such rank as the State Government may, by general or special order, prescribe in this behalf, to proceed, to the spot, to investigate the facts and circumstances of the case, and, if necessary, to take measures for the discovery and arrest of the offender: Provided that— (a) when information as to the commission of any such offence is given against any person by name and the case is not of a serious nature, the officer in charge of a police station need not proceed in person or depute a subordinate officer to make an investigation on the spot; (b) if it appears to the officer in charge of a police station that there is no sufficient ground for entering on an investigation, he shall not investigate the case: Provided further that in relation to an offence of rape, the recording of statement of the victim shall be conducted at the residence of the victim or in the place of her choice and as far as practicable by a woman police officer in the presence of her parents or guardian or near relatives or social worker of the locality and such statement may also be recorded through any audio-video electronic means including mobile phone. (2) In each of the cases mentioned in clauses (a) and (b) of the first proviso to sub-section (1), the officer in charge of the police station shall state in his report the reasons for not fully complying with the requirements of that sub-section by him, and, forward the daily diary report fortnightly to the Magistrate and in the case mentioned inclause (b) of the said proviso, the officer shall also forthwith notify to the informant, if any, in such manner as may be prescribed by rules made by the State Government. (3) On receipt of every information relating to the commission of an offence which is made punishable for seven years or more, the officer in charge of a police station shall, from such date, as may be notified within a period of five years by the State Government in this regard, cause the forensic expert to visit the crime scene to collect forensic evidence in the offence and also cause videography of the process on mobile phone or any other electronic device: Provided that where forensic facility is not available in respect of any such offence, the State Government shall, until the facility in respect of that matter is developed or made in the State, notify the utilisation of such facility of any other State.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "investigation",
+              "procedure"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "177",
+          "heading": "Report how submitted",
+          "content": "(1) Every report sent to a Magistrate under section 176 shall, if the State Government so directs, be submitted through such superior officer of police as the State Government, by general or special order, appoints in that behalf. (2) Such superior officer may give such instructions to the officer in charge of the police station as he thinks fit, and shall, after recording such instructions on such report, transmit the same without delay to the Magistrate.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "how",
+              "report",
+              "submitted"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "185",
+          "heading": "Search by police officer",
+          "content": "(1) Whenever an officer in charge of a police station or a police officer making an investigation has reasonable grounds for believing that anything necessary for the purposes of an investigation into any offence which he is authorised to investigate may be found in any place within the limits of the police station of which he is in charge, or to which he is attached, and that such thing cannot in his opinion be otherwise obtained without undue delay, such officer may, after recording in writing the grounds of his belief in the case-diary and specifying in such writing, so far as possible, the thing for which search is to be made, search, or cause search to be made, for such thing in any place within the limits of such station. (2) A police officer proceeding under sub-section (1), shall, if practicable, conduct the search in person: Provided that the search conducted under this section shall be recorded through audio-video electronic means preferably by mobile phone. (3) If he is unable to conduct the search in person, and there is no other person competent to make the search present at the time, he may, after recording in writing his reasons for so doing, require any officer subordinate to him to make the search, and he shall deliver to such subordinate officer an order in writing, specifying the place to be searched, and so far as possible, the thing for which search is to be made; and such subordinate officer may thereupon search for such thing in such place. (4) The provisions of this Sanhita as to search-warrants and the general provisions as to searches contained in section 103 shall, so far as may be, apply to a search made under this section. (5) Copies of any record made under sub-section (1) or sub-section (3) shall forthwith, but not later than forty-eight hours, be sent to the nearest Magistrate empowered to take cognizance of the offence, and the owner or occupier of the place searched shall, on application, be furnished, free of cost, with a copy of the same by the Magistrate.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "officer",
+              "police",
+              "search"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "187",
+          "heading": "Procedure when investigation cannot be completed in twenty-four hours",
+          "content": "(1) Whenever any person is arrested and detained in custody, and it appears that the investigation cannot be completed within the period of twenty-four hours fixed by section 58, and there are grounds for believing that the accusation or information is well-founded, the officer in charge of the police station or the police officer making the investigation, if he is not below the rank of sub-inspector, shall forthwith transmit to the nearest Magistrate a copy of the entries in the diary hereinafter specified relating to the case, and shall at the same time forward the accused to such Magistrate. (2) The Magistrate to whom an accused person is forwarded under this section may, irrespective of whether he has or has no jurisdiction to try the case, after taking into consideration whether such person has not been released on bail or his bail has been cancelled, authorise, from time to time, the detention of the accused in such custody as such Magistrate thinks fit, for a term not exceeding fifteen days in the whole, or in parts, at any time during the initial forty days or sixty days out of detention period of sixty days or ninety days, as the case may be, as provided in sub-section (3), and if he has no jurisdiction to try the case or commit it for trial, and considers further detention unnecessary, he may order the accused to be forwarded to a Magistrate having such jurisdiction. (3) The Magistrate may authorise the detention of the accused person, beyond the period of fifteen days, if he is satisfied that adequate grounds exist for doing so, but no Magistrate shall authorise the detention of the accused person in custody under this sub-section for a total period exceeding— (i) ninety days, where the investigation relates to an offence punishable with death, imprisonment for life or imprisonment for a term of ten years or more; (ii) sixty days, where the investigation relates to any other offence, and, on the expiry of the said period of ninety days, or sixty days, as the case may be, the accused person shall be released on bail if he is prepared to and does furnish bail, and every person released on bail under this sub-section shall be deemed to be so released under the provisions of Chapter XXXV for the purposes of that Chapter. (4) No Magistrate shall authorise detention of the accused in custody of the police under this section unless the accused is produced before him in person for the first time and subsequently every time till the accused remains in the custody of the police, but the Magistrate may extend further detention in judicial custody on production of the accused either in person or through the audio-video electronic means. (5) No Magistrate of the second class, not specially empowered in this behalf by the High Court, shall authorise detention in the custody of the police. Explanation I.—For the avoidance of doubts, it is hereby declared that, notwithstanding the expiry of the period specified in sub-section (3), the accused shall be detained in custody so long as he does not furnish bail. Explanation II.—If any question arises whether an accused person was produced before the Magistrate as required under sub-section (4), the production of the accused person may be proved by his signature on the order authorising detention or by the order certified by the Magistrate as to production of the accused person through the audio-video electronic means, as the case may be: Provided that in case of a woman under eighteen years of age, the detention shall be authorised to be in the custody of a remand home or recognised social institution: Provided further that no person shall be detained otherwise than in police station under police custody or in prison under judicial custody or a place declared as prison by the Central Government or the State Government. (6) Notwithstanding anything contained in sub-section (1) to sub-section (5), the officer in charge of the police station or the police officer making the investigation, if he is not below the rank of a sub-inspector, may, where a Magistrate is not available, transmit to the nearest Executive Magistrate, on whom the powers of a Magistrate have been conferred, a copy of the entry in the diary hereinafter specified relating to the case, and shall, at the same time, forward the accused to such Executive Magistrate, and thereupon such Executive Magistrate, may, for reasons to be recorded in writing, authorise the detention of the accused person in such custody as he may think fit for a term not exceeding seven days in the aggregate; and, on the expiry of the period of detention so authorised, the accused person shall be released on bail except where an order for further detention of the accused person has been made by a Magistrate competent to make such order; and, where an order for such further detention is made, the period during which the accused person was detained in custody under the orders made by an Executive Magistrate under this sub- section, shall be taken into account in computing the period specified in sub-section (3): Provided that before the expiry of the period aforesaid, the Executive Magistrate shall transmit to the nearest Judicial Magistrate the records of the case together with a copy of the entries in the diary relating to the case which was transmitted to him by the officer in charge of the police station or the police officer making the investigation, as the case may be. (7) A Magistrate authorising under this section detention in the custody of the police shall record his reasons for so doing. (8) Any Magistrate other than the Chief Judicial Magistrate making such order shall forward a copy of his order, with his reasons for making it, to the Chief Judicial Magistrate. (9) If in any case triable by a Magistrate as a summons-case, the investigation is not concluded within a period of six months from the date on which the accused was arrested, the Magistrate shall make an order stopping further investigation into the offence unless the officer making the investigation satisfies the Magistrate that for special reasons and in the interests of justice the continuation of the investigation beyond the period of six months is necessary. (10) Where any order stopping further investigation into an offence has been made under sub-section (9), the Sessions Judge may, if he is satisfied, on an application made to him or otherwise, that further investigation into the offence ought to be made, vacate the order made under sub-section (9) and direct further investigation to be made into the offence subject to such directions with regard to bail and other matters as he may specify.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "cannot",
+              "completed",
+              "four",
+              "hours",
+              "investigation",
+              "procedure"
+            ]
+          }
+        },
+        {
+          "act_code": "BNSS_2023",
+          "act_name": "The Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "section_number": "193",
+          "heading": "Report of police officer on completion of investigation",
+          "content": "(1) Every investigation under this Chapter shall be completed without unnecessary delay. (2) The investigation in relation to an offence under sections 64, 65, 66, 67, 68, 70, 71 of the Bharatiya Nyaya Sanhita, 2023 or under sections 4, 6, 8 or section 10 of the Protection of Children from Sexual Offences Act, 2012 shall be completed within two months from the date on which the information was recorded by the officer in charge of the police station. (3) (i) As soon as the investigation is completed, the officer in charge of the police station shall forward, including through electronic communication to a Magistrate empowered to take cognizance of the offence on a police report, a report in the form as the State Government may, by rules provide, stating— (a) the names of the parties; (b) the nature of the information; (c) the names of the persons who appear to be acquainted with the circumstances of the case; (d) whether any offence appears to have been committed and, if so, by whom; (e) whether the accused has been arrested; (f) whether the accused has been released on his bond or bail bond; (g) whether the accused has been forwarded in custody under section 190; (h) whether the report of medical examination of the woman has been attached where investigation relates to an offence under sections 64, 65, 66, 67, 68, 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023; (i) the sequence of custody in case of electronic device; (ii) the police officer shall, within a period of ninety days, inform the progress of the investigation by any means including through electronic communication to the informant or the victim; (iii) the officer shall also communicate, in such manner as the State Government may, by rules, provide, the action taken by him, to the person, if any, by whom the information relating to the commission of the offence was first given. (4) Where a superior officer of police has been appointed under section 177, the report shall, in any case in which the State Government by general or special order so directs, be submitted through that officer, and he may, pending the orders of the Magistrate, direct the officer in charge of the police station to make further investigation. (5) Whenever it appears from a report forwarded under this section that the accused has been released on his bond or bail bond, the Magistrate shall make such order for the discharge of such bond or bail bond or otherwise as he thinks fit. (6) When such report is in respect of a case to which section 190 applies, the police officer shall forward to the Magistrate along with the report— (a) all documents or relevant extracts thereof on which the prosecution proposes to rely other than those already sent to the Magistrate during investigation; (b) the statements recorded under section 180 of all the persons whom the prosecution proposes to examine as its witnesses. (7) If the police officer is of opinion that any part of any such statement is not relevant to the subject matter of the proceedings or that its disclosure to the accused is not essential in the interests of justice and is inexpedient in the public interest, he shall indicate that part of the statement and append a note requesting the Magistrate to exclude that part from the copies to be granted to the accused and stating his reasons for making such request. (8) Subject to the provisions contained in sub-section (7), the police officer investigating the case shall also submit such number of copies of the police report along with other documents duly indexed to the Magistrate for supply to the accused as required under section 230: Provided that supply of report and other documents by electronic communication shall be considered as duly served. (9) Nothing in this section shall be deemed to preclude further investigation in respect of an offence after a report under sub-section (3) has been forwarded to the Magistrate and, where upon such investigation, the officer in charge of the police station obtains further evidence, oral or documentary, he shall forward to the Magistrate a further report or reports regarding such evidence in the form as the State Government may, by rules, provide; and the provisions of sub-sections (3) to (8) shall, as far as may be, apply in relation to such report or reports as they apply in relation to a report forwarded under sub-section (3): Provided that further investigation during the trial may be conducted with the permission of the Court trying the case and the same shall be completed within a period of ninety days which may be extended with the permission of the Court.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content",
+            "tags": [
+              "completion",
+              "investigation",
+              "officer",
+              "police",
+              "report"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "act_code": "BSA_2023",
+      "act_name": "The Bharatiya Sakshya Adhiniyam, 2023",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content",
+      "records": [
+        {
+          "act_code": "BSA_2023",
+          "act_name": "The Bharatiya Sakshya Adhiniyam, 2023",
+          "section_number": "62",
+          "heading": "Special provisions as to evidence relating to electronic record",
+          "content": "The contents of electronic records may be proved in accordance with the provisions of section 63.",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content",
+            "tags": [
+              "electronic",
+              "evidence",
+              "provisions",
+              "record",
+              "relating",
+              "special"
+            ]
+          }
+        },
+        {
+          "act_code": "BSA_2023",
+          "act_name": "The Bharatiya Sakshya Adhiniyam, 2023",
+          "section_number": "63",
+          "heading": "Admissibility of electronic records",
+          "content": "(1) Notwithstanding anything contained in this Adhiniyam, any information contained in an electronic record which is printed on paper, stored, recorded or copied in optical or magnetic media or semiconductor memory which is produced by a computer or any communication device or otherwise stored, recorded or copied in any electronic form (hereinafter referred to as the computer output) shall be deemed to be also a document, if the conditions mentioned in this section are satisfied in relation to the information and computer in question and shall be admissible in any proceedings, without further proof or production of the original, as evidence or any contents of the original or of any fact stated therein of which direct evidence would be admissible. (2) The conditions referred to in sub-section (1) in respect of a computer output shall be the following, namely:— (a) the computer output containing the information was produced by the computer or communication device during the period over which the computer or Communication device was used regularly to create, store or process information for the purposes of any activity regularly carried on over that period by the person having lawful control over the use of the computer or communication device; (b) during the said period, information of the kind contained in the electronic record or of the kind from which the information so contained is derived was regularly fed into the computer or Communication device in the ordinary course of the said activities; (c) throughout the material part of the said period, the computer or communication device was operating properly or, if not, then in respect of any period in which it was not operating properly or was out of operation during that part of the period, was not such as to affect the electronic record or the accuracy of its contents; and (d) the information contained in the electronic record reproduces or is derived from such information fed into the computer or Communication device in the ordinary course of the said activities. (3) Where over any period, the function of creating, storing or processing information for the purposes of any activity regularly carried on over that period as mentioned in clause (a) of sub-section (2) was regularly performed by means of one or more computers or communication device, whether— (a) in standalone mode; or (b) on a computer system; or (c) on a computer network; or (d) on a computer resource enabling information creation or providing information processing and storage; or (e) through an intermediary, all the computers or communication devices used for that purpose during that period shall be treated for the purposes of this section as constituting a single computer or communication device; and references in this section to a computer or communication device shall be construed accordingly. (4) In any proceeding where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things shall be submitted along with the electronic record at each instance where it is being submitted for admission, namely:— (a) identifying the electronic record containing the statement and describing the manner in which it was produced; (b) giving such particulars of any device involved in the production of that electronic record as may be appropriate for the purpose of showing that the electronic record was produced by a computer or a communication device referred to in clauses (a) to (e) of sub-section (3); (c) dealing with any of the matters to which the conditions mentioned in sub-section (2) relate, and purporting to be signed by a person in charge of the computer or communication device or the management of the relevant activities (whichever is appropriate) and an expert shall be evidence of any matter stated in the certificate; and for the purposes of this sub-section it shall be sufficient for a matter to be stated to the best of the knowledge and belief of the person stating it in the certificate specified in the Schedule. (5) For the purposes of this section,— (a) information shall be taken to be supplied to a computer or communication device if it is supplied thereto in any appropriate form and whether it is so supplied directly or (with or without human intervention) by means of any appropriate equipment; (b) a computer output shall be taken to have been produced by a computer or communication device whether it was produced by it directly or (with or without human intervention) by means of any appropriate equipment or by other electronic means as referred to in clauses (a) to (e) of sub-section (3).",
+          "status": "ACTIVE",
+          "law_pack": "CORE_CRIMINAL",
+          "metadata": {
+            "jurisdiction": "Union of India",
+            "effective_date": "2024-07-01",
+            "document_type": "BARE_ACT",
+            "source": "India Code, Government of India",
+            "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content",
+            "tags": [
+              "admissibility",
+              "electronic",
+              "records"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
