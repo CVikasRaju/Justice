@@ -10,6 +10,7 @@ from app.routes.drafts import router as drafts_router
 from app.routes.health import router as health_router
 from app.routes.ocr import router as ocr_router
 from app.routes.privacy import router as privacy_router
+from app.routes.profile import router as profile_router
 from app.security.auth import AuthMiddleware
 from app.services import Services, build_services, default_llm
 
@@ -58,6 +59,7 @@ def create_app(
     app.include_router(drafts_router, prefix=resolved.api_v1_prefix)
     app.include_router(ocr_router, prefix=resolved.api_v1_prefix)
     app.include_router(privacy_router, prefix=resolved.api_v1_prefix)
+    app.include_router(profile_router, prefix=resolved.api_v1_prefix)
 
     return app
 

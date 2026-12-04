@@ -200,15 +200,16 @@ def test_cascading_erasure_removes_private_data_and_records_an_anonymized_event(
             "(SELECT count(*) FROM public.profiles WHERE id = %s), "
             "(SELECT count(*) FROM public.cases WHERE id = %s), "
             "(SELECT count(*) FROM public.case_documents WHERE id = %s), "
-            "(SELECT count(*) FROM public.case_analyses WHERE id = %s)",
-            (user.id, case_id, document_id, case_id),
+            "(SELECT count(*) FROM public.case_analyses WHERE id = %s), "
+            "(SELECT count(*) FROM auth.users WHERE id = %s)",
+            (user.id, case_id, document_id, case_id, user.id),
         ).fetchone()
         event = connection.execute(
             "SELECT actor_user_id, metadata FROM public.audit_logs "
             "WHERE action = 'PII_ERASURE' ORDER BY id DESC LIMIT 1"
         ).fetchone()
 
-    assert counts == (0, 0, 0, 0)
+    assert counts == (0, 0, 0, 0, 0)
     assert phase2.storage.deleted
     assert not phase2.storage.uploaded
     assert event is not None

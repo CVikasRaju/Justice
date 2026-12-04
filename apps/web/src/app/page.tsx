@@ -83,11 +83,14 @@ export default function HomePage() {
           <a className="hover:text-slate-900" href="#workspaces">
             Workspaces
           </a>
-          <a className="hover:text-slate-900" href="#how-it-works">
-            How it works
+          <a className="hover:text-slate-900" href="/directory">
+            Advocate directory
           </a>
-          <a className="hover:text-slate-900" href="#disclaimer">
-            Disclaimer
+          <a
+            className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-slate-700"
+            href="/auth/sign-in"
+          >
+            Sign in
           </a>
         </nav>
       </header>
@@ -107,10 +110,10 @@ export default function HomePage() {
           </p>
           <div className="flex flex-wrap gap-3">
             <a
-              href="#workspaces"
+              href="/auth/sign-in"
               className="rounded-lg bg-slate-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-700"
             >
-              Explore the workspaces
+              Open your workspace
             </a>
             <a
               href="#disclaimer"

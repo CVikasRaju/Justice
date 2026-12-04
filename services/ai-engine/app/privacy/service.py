@@ -114,13 +114,24 @@ class PrivacyService:
                 "WHERE actor_user_id = %s",
                 (user_id,),
             )
+            # Removing the auth identity cascades to the profile and its cases,
+            # so the email and password cannot outlive the erasure. The explicit
+            # profile delete is a fallback for an already-missing auth row.
             deleted_profile = (
                 connection.execute(
-                    "DELETE FROM public.profiles WHERE id = %s RETURNING id",
+                    "DELETE FROM auth.users WHERE id = %s RETURNING id",
                     (user_id,),
                 ).fetchone()
                 is not None
             )
+            if not deleted_profile:
+                deleted_profile = (
+                    connection.execute(
+                        "DELETE FROM public.profiles WHERE id = %s RETURNING id",
+                        (user_id,),
+                    ).fetchone()
+                    is not None
+                )
             connection.execute(
                 "INSERT INTO public.audit_logs "
                 "(actor_user_id, action, resource_type, resource_id, metadata) "

@@ -82,3 +82,32 @@ class DraftBody(BaseModel):
     query: str = Field(min_length=3, max_length=5000)
     facts: dict[str, Any] = Field(default_factory=dict)
     case_id: uuid.UUID | None = None
+
+
+SelfSelectableRole = Literal["citizen", "advocate", "student", "police_io"]
+
+
+class ProfileOnboardingRequest(BaseModel):
+    """Self-service profile fields.
+
+    Institutional roles (police_admin, platform_admin) are provisioned by the
+    platform and are deliberately absent from this schema, so a user can never
+    post themselves into an administrative role.
+    """
+
+    full_name: str = Field(min_length=2, max_length=120)
+    role: SelfSelectableRole
+    preferred_language: str = Field(min_length=2, max_length=12)
+    state_jurisdiction: str = Field(min_length=2, max_length=100)
+    city: str | None = Field(default=None, max_length=100)
+    is_adult_confirmed: bool = False
+
+
+class ProfileView(BaseModel):
+    id: uuid.UUID
+    role: str
+    full_name: str
+    preferred_language: str
+    state_jurisdiction: str | None
+    city: str | None
+    is_adult_confirmed: bool

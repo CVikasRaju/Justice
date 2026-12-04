@@ -13,6 +13,7 @@ from app.orchestration.store import PostgresAnalysisStore
 from app.privacy.audit import AuditLogger
 from app.privacy.consent import ConsentService
 from app.privacy.service import PrivacyService
+from app.profile.service import ProfileService
 from app.security.auth import SupabaseJWTVerifier
 from app.security.entitlements import EntitlementService
 from app.security.file_validator import FileValidator
@@ -37,6 +38,7 @@ class Services:
     audit: AuditLogger | None
     cases: CaseService | None
     privacy: PrivacyService | None
+    profile: ProfileService | None
     pipeline: AnalysisPipeline | None
     analysis_store: AnalysisStore | None
 
@@ -69,6 +71,9 @@ def build_services(
 
     cases: CaseService | None = None
     privacy: PrivacyService | None = None
+    profile: ProfileService | None = None
+    if database and audit:
+        profile = ProfileService(database, audit)
     if database and entitlements and audit and consent:
         cases = CaseService(
             database=database,
@@ -126,6 +131,7 @@ def build_services(
         audit=audit,
         cases=cases,
         privacy=privacy,
+        profile=profile,
         pipeline=resolved_pipeline,
         analysis_store=analysis_store,
     )
