@@ -1,1 +1,1 @@
-"""Versioned API routes."""
+"""Versioned FastAPI route modules."""

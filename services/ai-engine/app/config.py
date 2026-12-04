@@ -33,11 +33,17 @@ class Settings(BaseSettings):
     supabase_service_role_key: SecretStr
     supabase_anon_key: SecretStr | None = None
     database_url: SecretStr | None = None
+    supabase_jwt_secret: SecretStr | None = None
+    supabase_jwt_audience: str = "authenticated"
+    supabase_jwks_url: AnyHttpUrl | None = None
+    supabase_storage_bucket: str = "case-documents"
+    consent_notice_version: str = "2026-12-01"
 
     llm_provider: LLMProvider = "gemini"
     llm_api_key: SecretStr | None = None
     llm_model: str = "gemini-2.5-flash"
     llm_base_url: AnyHttpUrl | None = None
+    llm_max_tokens: int = Field(default=4096, ge=256, le=16384)
 
     embeddings_provider: EmbeddingsProvider = "gemini"
     embeddings_api_key: SecretStr | None = None

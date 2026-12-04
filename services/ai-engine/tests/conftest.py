@@ -46,6 +46,17 @@ def postgres_url(tmp_path_factory: pytest.TempPathFactory) -> Iterator[str]:
         server.cleanup()
 
 
+@pytest.fixture()
+def phase2(seeded_database: str):
+    from tests.phase2_support import build_harness
+
+    harness = build_harness(seeded_database)
+    try:
+        yield harness
+    finally:
+        harness.close()
+
+
 @pytest.fixture(scope="session")
 def seeded_database(postgres_url: str) -> str:
     """Ingest the verified seed corpus once for all integration tests."""

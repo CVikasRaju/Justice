@@ -57,6 +57,20 @@ QUERY_STOPWORDS = frozenset(
 
 COVERAGE_WEIGHT = 0.02
 
+# Product-level query hints for named Indian legal concepts whose section
+# heading does not contain the user's words. This is not a citation guess: it
+# adds a retrieval term, and the verifier still validates the cited row.
+LEGAL_QUERY_HINTS: tuple[tuple[re.Pattern[str], tuple[str, str]], ...] = (
+    (
+        re.compile(r"\b(?:zero\s+fir|another\s+district|different\s+district)\b", re.I),
+        ("BNSS_2023", "173"),
+    ),
+    (
+        re.compile(r"\b(?:audio[- ]?video|video\s+recording)\b", re.I),
+        ("BNSS_2023", "105"),
+    ),
+)
+
 
 @dataclass(frozen=True)
 class StatuteReference:
@@ -142,6 +156,9 @@ class Retriever:
         mappings: list[CrosswalkRecord],
     ) -> str:
         terms = [query]
+        for pattern, (act_code, section) in LEGAL_QUERY_HINTS:
+            if pattern.search(query):
+                terms.append(f"{act_code.replace('_', ' ')} Section {section}")
         for mapping in mappings:
             for act_code, section in (
                 (mapping.new_act_code, mapping.new_section),
