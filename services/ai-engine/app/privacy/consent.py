@@ -33,7 +33,7 @@ class ConsentService:
         row = conn.execute(
             "SELECT consented, withdrawn_at FROM public.consent_records "
             "WHERE user_id = %s AND purpose_code = %s "
-            "ORDER BY consented_at DESC LIMIT 1",
+            "ORDER BY consented_at DESC, id DESC LIMIT 1",
             (user_id, purpose_code),
         ).fetchone()
         return bool(row is not None and row["consented"] and row["withdrawn_at"] is None)
@@ -102,7 +102,7 @@ class ConsentService:
             rows = connection.execute(
                 "SELECT purpose_code, consented, consented_at, withdrawn_at, notice_version "
                 "FROM public.consent_records WHERE user_id = %s "
-                "ORDER BY consented_at DESC",
+                "ORDER BY consented_at DESC, id DESC",
                 (user_id,),
             ).fetchall()
         return [dict(row) for row in rows]

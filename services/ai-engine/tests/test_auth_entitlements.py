@@ -2,6 +2,9 @@ import json
 import time
 
 import jwt
+import pytest
+from cryptography.hazmat.primitives import serialization
+from cryptography.hazmat.primitives.asymmetric import rsa
 
 from tests.phase2_support import Harness, citation, citizen_payload
 
@@ -74,6 +77,48 @@ def test_anon_role_claim_is_rejected(phase2: Harness) -> None:
         json=_body(),
     )
     assert response.status_code == 401
+
+
+def test_rs256_token_is_verified_with_jwks(
+    phase2: Harness,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    user = phase2.create_user(tier="advocate_pro")
+    private_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    public_key = private_key.public_key().public_bytes(
+        serialization.Encoding.PEM,
+        serialization.PublicFormat.SubjectPublicKeyInfo,
+    )
+
+    class SigningKey:
+        key = public_key
+
+    class JWKS:
+        def get_signing_key_from_jwt(self, token: str) -> SigningKey:
+            del token
+            return SigningKey()
+
+    verifier = phase2.services.auth
+    monkeypatch.setattr(verifier, "_jwks", lambda: JWKS())
+    token = jwt.encode(
+        {
+            "sub": str(user.id),
+            "aud": "authenticated",
+            "role": "authenticated",
+            "exp": int(time.time()) + 60,
+        },
+        private_key,
+        algorithm="RS256",
+    )
+    payload = citizen_payload(citation("BNS_2023", "318"))
+    phase2.llm.script(json.dumps(payload))
+
+    response = phase2.client.post(
+        "/api/v1/analysis/analyze",
+        headers={"Authorization": f"Bearer {token}"},
+        json=_body(),
+    )
+    assert response.status_code == 200, response.text
 
 
 def test_free_user_is_blocked_on_the_fourth_daily_request(phase2: Harness) -> None:

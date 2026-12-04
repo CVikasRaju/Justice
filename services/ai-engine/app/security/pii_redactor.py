@@ -25,7 +25,7 @@ _PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     (
         "AADHAAR",
         re.compile(
-            r"(?i)\b(?:aadhaar|uid)\s*(?:number|no\.?)?\s*[:\-]?\s*"
+            r"(?i)\b(?:aadhaar|uid)\b[^\d\n]{0,30}"
             r"(?:\d{4}\s?\d{4}\s?\d{4}|\d{12})"
             r"|\b\d{4}\s\d{4}\s\d{4}\b"
         ),

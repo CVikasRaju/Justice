@@ -33,6 +33,17 @@ def test_redacts_all_sensitive_identifiers_and_rehydrates() -> None:
     assert result.rehydrate(result.redacted_text) == text
 
 
+def test_aadhaar_contiguous_after_context_words_is_redacted() -> None:
+    result = PIIRedactor().redact(
+        "Aadhaar number is 123456789012 and UID: 1111 2222 3333"
+    )
+
+    assert "123456789012" not in result.redacted_text
+    assert "1111 2222 3333" not in result.redacted_text
+    assert "[AADHAAR_1]" in result.redacted_text
+    assert "[AADHAAR_2]" in result.redacted_text
+
+
 def test_bank_account_and_ifsc_are_redacted_without_swallowing_aadhaar() -> None:
     text = "A/c 123456789012 at IFSC HDFC0001234, Aadhaar 1111 2222 3333"
     result = PIIRedactor().redact(text)

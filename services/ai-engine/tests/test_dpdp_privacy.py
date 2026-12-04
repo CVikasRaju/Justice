@@ -88,6 +88,73 @@ def test_case_creation_is_blocked_until_explicit_consent_is_recorded(phase2: Har
     assert count is not None and int(count[0]) == 2
 
 
+def test_data_export_is_owner_scoped_and_contains_only_that_users_records(
+    phase2: Harness,
+) -> None:
+    owner = phase2.create_user(tier="advocate_pro")
+    phase2.grant_consent(owner)
+    case_id = phase2.create_case(owner)
+    document = phase2.upload_pdf(owner, case_id, "Owner-only export text")
+
+    stranger = phase2.create_user(tier="free")
+    phase2.grant_consent(stranger)
+    stranger_case = phase2.create_case(stranger, title="Stranger case")
+
+    response = phase2.client.get("/api/v1/privacy/export", headers=owner.headers)
+    assert response.status_code == 200, response.text
+    body = response.json()
+
+    assert body["profile"]["id"] == str(owner.id)
+    assert [item["id"] for item in body["cases"]] == [case_id]
+    assert [item["id"] for item in body["documents"]] == [document["id"]]
+    assert body["consents"]
+    assert stranger_case not in response.text
+    assert str(stranger.id) not in response.text
+
+
+def test_withdrawal_is_immediately_enforced_on_case_creation(phase2: Harness) -> None:
+    user = phase2.create_user(tier="free")
+    phase2.grant_consent(user)
+    phase2.create_case(user)
+
+    withdrawn = phase2.client.post(
+        "/api/v1/privacy/consent",
+        headers=user.headers,
+        json={
+            "notice_version": phase2.settings.consent_notice_version,
+            "purposes": [
+                {"purpose_code": "LEGAL_CASE_PROCESSING", "consented": False}
+            ],
+        },
+    )
+    assert withdrawn.status_code == 201, withdrawn.text
+
+    history = phase2.client.get(
+        "/api/v1/privacy/consent",
+        headers=user.headers,
+    )
+    assert history.status_code == 200
+    latest = next(
+        row
+        for row in history.json()
+        if row["purpose_code"] == "LEGAL_CASE_PROCESSING"
+    )
+    assert latest["consented"] is False
+    assert latest["withdrawn_at"] is not None
+
+    blocked = phase2.client.post(
+        "/api/v1/cases",
+        headers=user.headers,
+        json={
+            "title": "After withdrawal",
+            "domain": "CRIMINAL",
+            "jurisdiction_state": "Karnataka",
+        },
+    )
+    assert blocked.status_code == 403
+    assert "consent" in blocked.json()["detail"].lower()
+
+
 def test_cascading_erasure_removes_private_data_and_records_an_anonymized_event(
     phase2: Harness,
 ) -> None:
