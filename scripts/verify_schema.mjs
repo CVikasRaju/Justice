@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -6,12 +6,7 @@ import { PGlite } from "@electric-sql/pglite";
 import { vector } from "@electric-sql/pglite/vector";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const MIGRATION = path.join(
-  ROOT,
-  "supabase",
-  "migrations",
-  "001_initial_schema.sql",
-);
+const MIGRATIONS_DIR = path.join(ROOT, "supabase", "migrations");
 
 const EXPECTED_TABLES = [
   "advocate_directory",
@@ -45,13 +40,18 @@ await db.exec(
     "CREATE OR REPLACE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$ SELECT NULL::uuid $$;",
 );
 
-const sql = await readFile(MIGRATION, "utf8");
+const migrationFiles = (await readdir(MIGRATIONS_DIR))
+  .filter((file) => file.endsWith(".sql"))
+  .sort();
 
-try {
-  await db.exec(sql);
-  pass("migration applied cleanly");
-} catch (error) {
-  fail(`migration failed: ${String(error.message).split("\n")[0]}`);
+for (const file of migrationFiles) {
+  const sql = await readFile(path.join(MIGRATIONS_DIR, file), "utf8");
+  try {
+    await db.exec(sql);
+    pass(`migration applied: ${file}`);
+  } catch (error) {
+    fail(`migration failed (${file}): ${String(error.message).split("\n")[0]}`);
+  }
 }
 
 const tableRows = await db.query(
@@ -108,12 +108,27 @@ const indexRows = await db.query(
 );
 const indexes = new Set(indexRows.rows.map((row) => row.indexname));
 
-for (const index of ["idx_statute_embedding", "idx_statute_tsv", "idx_statute_lookup"]) {
+for (const index of [
+  "idx_statute_embedding",
+  "idx_statute_tsv",
+  "idx_statute_lookup",
+  "idx_crosswalk_old_lookup",
+  "idx_crosswalk_new_lookup",
+]) {
   if (indexes.has(index)) {
     pass(`index present: ${index}`);
   } else {
     fail(`missing index: ${index}`);
   }
+}
+
+const functionRows = await db.query(
+  "SELECT proname FROM pg_proc WHERE proname = 'hybrid_statute_search'",
+);
+if (functionRows.rows.length > 0) {
+  pass("function present: hybrid_statute_search");
+} else {
+  fail("missing function: hybrid_statute_search");
 }
 
 const triggerRows = await db.query(

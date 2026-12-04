@@ -32,6 +32,7 @@ class Settings(BaseSettings):
     supabase_url: AnyHttpUrl
     supabase_service_role_key: SecretStr
     supabase_anon_key: SecretStr | None = None
+    database_url: SecretStr | None = None
 
     llm_provider: LLMProvider = "gemini"
     llm_api_key: SecretStr | None = None
@@ -40,8 +41,10 @@ class Settings(BaseSettings):
 
     embeddings_provider: EmbeddingsProvider = "gemini"
     embeddings_api_key: SecretStr | None = None
-    embeddings_model: str = "text-embedding-004"
+    # gemini-embedding-001 supports outputDimensionality; the schema expects 1536.
+    embeddings_model: str = "gemini-embedding-001"
     embeddings_dimension: int = Field(default=1536, ge=1)
+    embeddings_base_url: AnyHttpUrl | None = None
 
     razorpay_key_id: str | None = None
     razorpay_key_secret: SecretStr | None = None
