@@ -8,6 +8,7 @@ from fastapi import APIRouter, File, Form, HTTPException, Request, UploadFile
 from app.agents.schemas import AnalysisRequest, AnalysisResponse
 from app.cases.service import CaseError
 from app.orchestration.pipeline import UnverifiableOutputError
+from app.privacy.consent import ConsentError
 from app.routes.analysis import profile_role, role_mode_for
 from app.security.auth import get_current_user
 from app.security.entitlements import EntitlementError, Feature
@@ -34,6 +35,15 @@ async def analyze_document(
     ):
         raise HTTPException(status_code=503, detail="The AI engine is unavailable")
 
+    if services.rate_limiter is not None:
+        services.rate_limiter.check(
+            scope="ocr",
+            subject=str(user.id),
+            limit=services.settings.rate_limit_ocr_per_ten_minutes,
+            window_seconds=600,
+            detail="OCR upload rate limit exceeded (5 uploads per 10 minutes).",
+        )
+
     parsed_case_id = None
     if case_id:
         import uuid
@@ -43,10 +53,22 @@ async def analyze_document(
         except ValueError as exc:
             raise HTTPException(status_code=400, detail="Invalid case id") from exc
 
+    role = profile_role(services, user.id)
+    if services.consent is not None:
+        try:
+            services.consent.require(user.id, "DOCUMENT_OCR")
+        except ConsentError as exc:
+            raise HTTPException(status_code=exc.status_code, detail=exc.detail) from exc
+
+    feature = (
+        Feature.ADVOCATE_TOOLS
+        if role in {"advocate", "student"}
+        else Feature.OCR_ANALYZE
+    )
     try:
         services.entitlements.require(
             user.id,
-            Feature.OCR_ANALYZE,
+            feature,
             case_id=parsed_case_id,
         )
     except EntitlementError as exc:
@@ -79,7 +101,6 @@ async def analyze_document(
     if not isinstance(facts_payload, dict):
         raise HTTPException(status_code=400, detail="Facts must be a JSON object")
 
-    role = profile_role(services, user.id)
     try:
         return await services.pipeline.analyze(
             user.id,

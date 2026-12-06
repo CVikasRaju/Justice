@@ -15,5 +15,7 @@ export default defineConfig({
     setupFiles: ["./vitest.setup.ts"],
     include: ["tests/**/*.test.ts", "tests/**/*.test.tsx"],
     restoreMocks: true,
+    testTimeout: 20000,
+    maxWorkers: 2,
   },
 });

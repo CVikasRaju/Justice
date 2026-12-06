@@ -109,4 +109,19 @@ describe("analysis result screens", () => {
       screen.getByText(/shown for context only; regenerate before relying on it/),
     ).toBeInTheDocument();
   });
+
+  it("allows copying a generated draft even without a saved case id", () => {
+    const response = responseWith({
+      ...citizenOutput,
+      draft: "To the Station House Officer,\n\nRequesting FIR registration.",
+    });
+    render(<AnalysisResult response={response} />);
+
+    expect(
+      screen.getByRole("button", { name: "Copy draft" }),
+    ).toBeEnabled();
+    expect(
+      screen.queryByRole("button", { name: "Download PDF" }),
+    ).not.toBeInTheDocument();
+  });
 });

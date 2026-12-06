@@ -119,6 +119,35 @@ describe("DPDP Privacy Center", () => {
     ).toBeInTheDocument();
   });
 
+  it("renders the configured Grievance Officer under DPDP Rule 9", () => {
+    render(
+      <PrivacyCenter
+        records={records}
+        noticeVersion="2026-12-01"
+        grievanceOfficer={{
+          name: "Asha Rao",
+          email: "grievance@example.in",
+        }}
+      />,
+    );
+
+    expect(
+      screen.getByRole("heading", { name: "Grievance Officer" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Asha Rao")).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "grievance@example.in" }),
+    ).toHaveAttribute("href", "mailto:grievance@example.in");
+  });
+
+  it("does not invent grievance contact details when they are unset", () => {
+    render(<PrivacyCenter records={records} noticeVersion="2026-12-01" />);
+
+    expect(
+      screen.getByText(/Grievance Officer contact details are not configured/),
+    ).toBeInTheDocument();
+  });
+
   it("requires a typed confirmation before erasing the account", async () => {
     vi.mocked(fetch).mockResolvedValueOnce(
       okResponse({ deleted_profile: true }),

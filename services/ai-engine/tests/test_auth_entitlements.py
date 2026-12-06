@@ -84,6 +84,7 @@ def test_rs256_token_is_verified_with_jwks(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     user = phase2.create_user(tier="advocate_pro")
+    phase2.grant_consent(user)
     private_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
     public_key = private_key.public_key().public_bytes(
         serialization.Encoding.PEM,
@@ -123,6 +124,7 @@ def test_rs256_token_is_verified_with_jwks(
 
 def test_free_user_is_blocked_on_the_fourth_daily_request(phase2: Harness) -> None:
     user = phase2.create_user(tier="free")
+    phase2.grant_consent(user)
     payload = citizen_payload(citation("BNS_2023", "318"))
     phase2.llm.script(json.dumps(payload), json.dumps(payload), json.dumps(payload))
 
@@ -145,6 +147,7 @@ def test_free_user_is_blocked_on_the_fourth_daily_request(phase2: Harness) -> No
 
 def test_paid_user_is_not_subject_to_the_free_daily_cap(phase2: Harness) -> None:
     user = phase2.create_user(tier="advocate_pro")
+    phase2.grant_consent(user)
     payload = citizen_payload(citation("BNS_2023", "318"))
     phase2.llm.script(*[json.dumps(payload) for _ in range(4)])
 
@@ -155,3 +158,37 @@ def test_paid_user_is_not_subject_to_the_free_daily_cap(phase2: Harness) -> None
             json=_body(),
         )
         assert response.status_code == 200, response.text
+
+
+def test_draft_generation_accepts_clarification_answers(phase2: Harness) -> None:
+    user = phase2.create_user(tier="citizen_plus")
+    phase2.grant_consent(user)
+    payload = citizen_payload(citation("BNS_2023", "318"))
+    payload["draft"] = "To the Station House Officer,\n\nComplaint under BNS 318."
+    phase2.llm.script(json.dumps(payload))
+
+    first = phase2.client.post(
+        "/api/v1/drafts/generate",
+        headers=user.headers,
+        json={"query": "Draft a complaint for cheating", "facts": {}},
+    )
+    assert first.status_code == 200, first.text
+    assert first.json()["state"] == "CLARIFY"
+
+    second = phase2.client.post(
+        "/api/v1/drafts/generate",
+        headers=user.headers,
+        json={
+            "query": "Draft a complaint for cheating",
+            "facts": {},
+            "clarification_answers": {
+                "jurisdiction_state": "Karnataka",
+                "fir_registered": "No",
+                "arrest_status": "No",
+            },
+        },
+    )
+    assert second.status_code == 200, second.text
+    body = second.json()
+    assert body["state"] == "ANALYZE"
+    assert body["output"]["draft"].startswith("To the Station House Officer")

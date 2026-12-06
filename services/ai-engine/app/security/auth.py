@@ -105,7 +105,15 @@ class SupabaseJWTVerifier:
 class AuthMiddleware(BaseHTTPMiddleware):
     """Require a verified Supabase user token on every non-public route."""
 
-    PUBLIC_PATHS = frozenset({"/api/v1/health", "/health"})
+    # The Razorpay webhook authenticates with an HMAC signature instead of a
+    # Supabase token, so it must bypass the JWT middleware.
+    PUBLIC_PATHS = frozenset(
+        {
+            "/api/v1/health",
+            "/health",
+            "/api/v1/billing/razorpay-webhook",
+        }
+    )
 
     def __init__(self, app: Any, verifier: SupabaseJWTVerifier) -> None:  # noqa: ANN401
         super().__init__(app)

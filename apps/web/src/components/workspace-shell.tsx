@@ -61,6 +61,9 @@ export function WorkspaceShell({
             <a className="hover:text-slate-900" href="/directory">
               Advocate directory
             </a>
+            <a className="hover:text-slate-900" href="/pricing">
+              Plans &amp; billing
+            </a>
             <a className="hover:text-slate-900" href="/privacy">
               Privacy Center
             </a>

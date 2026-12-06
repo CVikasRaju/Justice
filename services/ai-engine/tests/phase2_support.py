@@ -45,6 +45,29 @@ class FakeStorage:
         return f"https://storage.test/{path}?signed=1"
 
 
+class FakeRazorpayTransport:
+    """Hermetic stand-in for the Razorpay REST API."""
+
+    def __init__(self) -> None:
+        self.calls: list[tuple[str, dict[str, Any]]] = []
+
+    async def post(
+        self,
+        path: str,
+        payload: dict[str, Any],
+    ) -> dict[str, Any]:
+        self.calls.append((path, payload))
+        if path == "/orders":
+            return {
+                "id": "order_test_0001",
+                "amount": payload["amount"],
+                "currency": "INR",
+            }
+        if path == "/subscriptions":
+            return {"id": "sub_test_0001"}
+        raise AssertionError(f"Unexpected Razorpay path: {path}")
+
+
 class ScriptedLLM:
     model_name = "scripted-test-model"
 
@@ -74,6 +97,8 @@ class ScriptedLLM:
 
 @dataclass(frozen=True)
 class TestUser:
+    __test__ = False
+
     id: uuid.UUID
     token: str
     headers: dict[str, str]
@@ -86,6 +111,7 @@ class Harness:
     services: Services
     storage: FakeStorage
     llm: ScriptedLLM
+    razorpay: FakeRazorpayTransport
     repository: PostgresStatuteRepository
     retriever: Retriever
     database_url: str
@@ -247,6 +273,12 @@ def build_harness(database_url: str) -> Harness:
         embeddings_dimension=1536,
         rate_limit_free_queries_per_day=3,
         consent_notice_version="2026-12-01",
+        razorpay_key_id="rzp_test_key",
+        razorpay_key_secret="test-razorpay-key-secret",
+        razorpay_webhook_secret="test-webhook-secret",
+        razorpay_plan_citizen_plus="plan_test_citizen_plus",
+        razorpay_plan_student="plan_test_student",
+        razorpay_plan_advocate_pro="plan_test_advocate_pro",
         llm_provider="openai",
         llm_api_key="test-llm-key",
         llm_model="scripted-test-model",
@@ -254,6 +286,7 @@ def build_harness(database_url: str) -> Harness:
     )
     storage = FakeStorage()
     llm = ScriptedLLM()
+    razorpay = FakeRazorpayTransport()
     database = Database(database_url)
     repository = PostgresStatuteRepository(database_url)
     retriever = Retriever(repository, LocalHashEmbedder())
@@ -271,6 +304,7 @@ def build_harness(database_url: str) -> Harness:
         settings,
         storage=storage,
         pipeline=pipeline,
+        razorpay_transport=razorpay,
     )
     from app.main import create_app
 
@@ -280,6 +314,7 @@ def build_harness(database_url: str) -> Harness:
         services=services,
         storage=storage,
         llm=llm,
+        razorpay=razorpay,
         repository=repository,
         retriever=retriever,
         database_url=database_url,

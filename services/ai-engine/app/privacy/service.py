@@ -74,6 +74,11 @@ class PrivacyService:
                 "ORDER BY created_at DESC LIMIT 1",
                 (user_id,),
             ).fetchone()
+            invoices = connection.execute(
+                "SELECT * FROM public.billing_invoices WHERE user_id = %s "
+                "ORDER BY paid_at DESC",
+                (user_id,),
+            ).fetchall()
 
         return {
             "profile": _jsonable(profile),
@@ -82,6 +87,7 @@ class PrivacyService:
             "documents": _jsonable([dict(row) for row in documents]),
             "analyses": _jsonable([dict(row) for row in analyses]),
             "subscription": _jsonable(subscription),
+            "invoices": _jsonable([dict(row) for row in invoices]),
         }
 
     async def erase_account(self, user_id: uuid.UUID) -> dict[str, Any]:

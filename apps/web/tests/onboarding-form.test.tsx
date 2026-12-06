@@ -29,6 +29,7 @@ describe("DPDP onboarding", () => {
   });
 
   it("starts with every consent unchecked and blocks without adult confirmation", async () => {
+    const user = userEvent.setup({ delay: null });
     render(<OnboardingForm defaultName="" noticeVersion="2026-12-01" />);
 
     expect(
@@ -44,11 +45,11 @@ describe("DPDP onboarding", () => {
       screen.getByRole("checkbox", { name: /18 years of age or older/ }),
     ).not.toBeChecked();
 
-    await userEvent.type(screen.getByLabelText("Full name"), "Asha Rao");
-    await userEvent.click(
+    await user.type(screen.getByLabelText("Full name"), "Asha Rao");
+    await user.click(
       screen.getByRole("checkbox", { name: /Account creation and security/ }),
     );
-    await userEvent.click(
+    await user.click(
       screen.getByRole("button", { name: "Save and enter workspace" }),
     );
 

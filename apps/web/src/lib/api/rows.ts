@@ -3,6 +3,7 @@ import { z } from "zod";
 import { LEGAL_DISCLAIMER } from "@/lib/legal/disclaimer";
 import type {
   AnalysisResponse,
+  BillingInvoice,
   CaseSummary,
   ConsentRecord,
   CrosswalkRow,
@@ -127,6 +128,16 @@ export const consentRowSchema = z.object({
   notice_version: z.string(),
 });
 
+export const billingInvoiceRowSchema = z.object({
+  id: z.string(),
+  plan_code: z.string(),
+  description: z.string(),
+  amount_paise: z.number().int().nonnegative(),
+  currency: z.string(),
+  status: z.string(),
+  paid_at: z.string(),
+});
+
 export const crosswalkRowSchema = z.object({
   old_act_code: z.string(),
   old_section: z.string(),
@@ -192,6 +203,10 @@ export function parseConsents(data: unknown): ConsentRecord[] {
 
 export function parseCrosswalk(data: unknown): CrosswalkRow[] {
   return parseArray(crosswalkRowSchema, data);
+}
+
+export function parseInvoices(data: unknown): BillingInvoice[] {
+  return parseArray(billingInvoiceRowSchema, data);
 }
 
 export function parseDirectory(data: unknown): DirectoryProfile[] {

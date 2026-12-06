@@ -360,6 +360,7 @@ export function CaseIntake({ cases, defaultState }: CaseIntakeProps) {
                   <p className="text-xs text-slate-500">
                     {item.domain} · {item.jurisdiction_state ?? "State not set"} ·{" "}
                     {item.status}
+                    {item.is_case_pack_unlocked ? " · Case Pack unlocked" : ""}
                   </p>
                 </div>
                 <a

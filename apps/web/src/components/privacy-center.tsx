@@ -20,9 +20,14 @@ const PURPOSE_ORDER = [
 interface PrivacyCenterProps {
   records: ConsentRecord[];
   noticeVersion: string;
+  grievanceOfficer?: { name: string; email: string } | null;
 }
 
-export function PrivacyCenter({ records, noticeVersion }: PrivacyCenterProps) {
+export function PrivacyCenter({
+  records,
+  noticeVersion,
+  grievanceOfficer = null,
+}: PrivacyCenterProps) {
   const [history, setHistory] = useState(records);
   const [pendingPurpose, setPendingPurpose] = useState<string | null>(null);
   const [confirmText, setConfirmText] = useState("");
@@ -246,6 +251,47 @@ export function PrivacyCenter({ records, noticeVersion }: PrivacyCenterProps) {
               );
             })}
           </ul>
+        )}
+      </section>
+
+      <section
+        aria-labelledby="grievance-heading"
+        className="rounded-2xl border border-slate-200 bg-white p-5"
+      >
+        <h2
+          id="grievance-heading"
+          className="text-lg font-semibold text-slate-900"
+        >
+          Grievance Officer
+        </h2>
+        <p className="mt-1 text-sm text-slate-600">
+          Under the DPDP Rules, 2025 (Rule 9), you may raise a grievance about
+          how your personal data is handled. This is the designated channel for
+          grievance redressal.
+        </p>
+        {grievanceOfficer ? (
+          <dl className="mt-3 space-y-1 text-sm text-slate-700">
+            <div className="flex flex-wrap gap-2">
+              <dt className="font-semibold">Name:</dt>
+              <dd>{grievanceOfficer.name}</dd>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <dt className="font-semibold">Email:</dt>
+              <dd>
+                <a
+                  className="underline"
+                  href={`mailto:${grievanceOfficer.email}`}
+                >
+                  {grievanceOfficer.email}
+                </a>
+              </dd>
+            </div>
+          </dl>
+        ) : (
+          <p className="mt-3 text-sm text-slate-600">
+            Grievance Officer contact details are not configured in this
+            environment.
+          </p>
         )}
       </section>
 

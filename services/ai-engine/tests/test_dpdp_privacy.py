@@ -4,7 +4,7 @@ import psycopg
 from psycopg.types.json import Jsonb
 
 from app.agents.schemas import AnalysisRequest
-from tests.phase2_support import Harness, citation, citizen_payload
+from tests.phase2_support import Harness, citation, citizen_payload, pdf_bytes
 
 
 def test_zero_raw_pii_reaches_the_mocked_llm(phase2: Harness) -> None:
@@ -216,3 +216,55 @@ def test_cascading_erasure_removes_private_data_and_records_an_anonymized_event(
     actor_user_id, metadata = event
     assert actor_user_id is None
     assert str(user.id) not in str(metadata)
+
+
+def test_consent_withdrawal_blocks_ai_and_ocr_endpoints_immediately(
+    phase2: Harness,
+) -> None:
+    user = phase2.create_user(tier="citizen_plus")
+    phase2.grant_consent(user)
+
+    withdrawn = phase2.client.post(
+        "/api/v1/privacy/consent",
+        headers=user.headers,
+        json={
+            "notice_version": phase2.settings.consent_notice_version,
+            "purposes": [
+                {"purpose_code": "LEGAL_CASE_PROCESSING", "consented": False},
+                {"purpose_code": "DOCUMENT_OCR", "consented": False},
+            ],
+        },
+    )
+    assert withdrawn.status_code == 201, withdrawn.text
+
+    analyze = phase2.client.post(
+        "/api/v1/analysis/analyze",
+        headers=user.headers,
+        json={
+            "query": "Explain Article 21",
+            "facts": {"jurisdiction_state": "Karnataka"},
+        },
+    )
+    assert analyze.status_code == 403
+    assert "consent" in analyze.json()["detail"].lower()
+
+    draft = phase2.client.post(
+        "/api/v1/drafts/generate",
+        headers=user.headers,
+        json={
+            "query": "Draft a grievance letter",
+            "facts": {"jurisdiction_state": "Karnataka"},
+        },
+    )
+    assert draft.status_code == 403
+    assert "consent" in draft.json()["detail"].lower()
+
+    ocr = phase2.client.post(
+        "/api/v1/ocr/analyze",
+        headers=user.headers,
+        files={"file": ("fir.pdf", pdf_bytes("Sample digital FIR text"), "application/pdf")},
+        data={"query": "Decode FIR", "facts": "{}"},
+    )
+    assert ocr.status_code == 403
+    assert "consent" in ocr.json()["detail"].lower()
+    assert phase2.llm.calls == 0

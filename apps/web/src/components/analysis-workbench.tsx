@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useId, useState, type FormEvent } from "react";
 
 import { AnalysisResult } from "@/components/analysis-result";
 import { analyzeCase, generateDraft } from "@/lib/api/client";
@@ -35,6 +35,7 @@ export function AnalysisWorkbench({
   draftRequested = false,
   endpoint,
 }: AnalysisWorkbenchProps) {
+  const queryId = useId();
   const [query, setQuery] = useState(initialQuery);
   const [questions, setQuestions] = useState<string[] | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -107,13 +108,13 @@ export function AnalysisWorkbench({
 
       <form onSubmit={handleSubmit} className="space-y-3">
         <label
-          htmlFor={`${title}-query`}
+          htmlFor={queryId}
           className="block text-sm font-medium text-slate-800"
         >
           Case query
         </label>
         <textarea
-          id={`${title}-query`}
+          id={queryId}
           required
           minLength={3}
           maxLength={5000}

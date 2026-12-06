@@ -5,11 +5,14 @@ from __future__ import annotations
 import argparse
 import json
 import logging
-from collections.abc import Sequence
+import os
+import time
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import httpx
 import psycopg
 from psycopg.types.json import Jsonb
 
@@ -28,6 +31,7 @@ class IngestionSummary:
     statutes: int
     chunks: int
     crosswalks: int
+    skipped: int = 0
 
 
 def load_seed_data(seed_dir: Path) -> tuple[list[StatuteSeedRecord], list[CrosswalkRecord]]:
@@ -153,32 +157,138 @@ def _upsert_crosswalk(
             )
 
 
+RETRYABLE_STATUS = frozenset({429, 500, 502, 503, 504})
+
+
+def checkpoint_key(act_code: str, section_number: str) -> str:
+    return f"{act_code}::{section_number}"
+
+
+def load_checkpoint(path: Path | None) -> set[str]:
+    """Read completed (act_code, section_number) keys from an earlier run."""
+
+    if path is None or not path.is_file():
+        return set()
+    try:
+        payload: Any = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Checkpoint file is not valid JSON: {path}") from exc
+    if not isinstance(payload, dict):
+        raise ValueError(f"Checkpoint file is not a JSON object: {path}")
+    completed = payload.get("completed")
+    if not isinstance(completed, list):
+        return set()
+    return {str(item) for item in completed}
+
+
+def save_checkpoint(path: Path, completed: set[str]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(f"{path.suffix}.tmp")
+    temporary.write_text(
+        json.dumps({"completed": sorted(completed)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    os.replace(temporary, path)
+
+
+def embed_batch_with_backoff(
+    embedder: EmbeddingProvider,
+    batch: Sequence[str],
+    *,
+    max_retries: int = 5,
+    base_delay: float = 1.0,
+    sleeper: Callable[[float], None] = time.sleep,
+) -> list[list[float]]:
+    """Retry 429/5xx embedding failures with capped exponential backoff."""
+
+    for attempt in range(max_retries + 1):
+        try:
+            vectors = embedder.embed_documents(batch)
+        except httpx.HTTPStatusError as exc:
+            if (
+                exc.response.status_code not in RETRYABLE_STATUS
+                or attempt == max_retries
+            ):
+                raise
+        except httpx.TransportError:
+            if attempt == max_retries:
+                raise
+        else:
+            if len(vectors) != len(batch):
+                raise ValueError("Embedding provider returned a mismatched batch")
+            for vector in vectors:
+                if len(vector) != embedder.dimension:
+                    raise ValueError(
+                        "Embedding dimension does not match configuration"
+                    )
+            return vectors
+
+        sleeper(min(base_delay * (2**attempt), 30.0))
+
+    raise AssertionError("embedding retry loop exhausted")
+
+
 def ingest_seed_data(
     seed_dir: Path,
     database_url: str,
     embedder: EmbeddingProvider,
     batch_size: int = 64,
+    *,
+    law_pack: str | None = None,
+    checkpoint_file: Path | None = None,
+    max_retries: int = 5,
+    retry_base_delay: float = 1.0,
+    sleeper: Callable[[float], None] = time.sleep,
 ) -> IngestionSummary:
-    """Chunk, embed and idempotently upsert the full seed corpus."""
+    """Chunk, embed and idempotently upsert the full seed corpus.
+
+    Each batch commits and checkpoints independently, so an interrupted
+    full-corpus run resumes without re-embedding completed sections. The
+    `(act_code, section_number)` upsert keeps reruns idempotent.
+    """
+
+    if batch_size < 1:
+        raise ValueError("batch_size must be at least 1")
 
     statutes, crosswalks = load_seed_data(seed_dir)
-    chunks = build_chunks(statutes)
-    texts = [chunk.embedding_text for chunk in chunks]
+    if law_pack is not None:
+        statutes = [item for item in statutes if item.law_pack == law_pack]
+        act_codes = {item.act_code for item in statutes}
+        crosswalks = [
+            item for item in crosswalks if item.new_act_code in act_codes
+        ]
 
-    embeddings: list[list[float]] = []
-    for start in range(0, len(texts), batch_size):
-        batch = texts[start : start + batch_size]
-        vectors = embedder.embed_documents(batch)
-        if len(vectors) != len(batch):
-            raise ValueError("Embedding provider returned a mismatched batch")
-        for vector in vectors:
-            if len(vector) != embedder.dimension:
-                raise ValueError("Embedding dimension does not match configuration")
-        embeddings.extend(vectors)
+    chunks = build_chunks(statutes)
+    completed = load_checkpoint(checkpoint_file)
+    pending = [
+        chunk
+        for chunk in chunks
+        if checkpoint_key(chunk.act_code, chunk.section_number) not in completed
+    ]
+    skipped = len(chunks) - len(pending)
 
     with psycopg.connect(database_url) as conn:
-        _upsert_chunks(conn, chunks, embeddings)
+        for start in range(0, len(pending), batch_size):
+            batch = pending[start : start + batch_size]
+            vectors = embed_batch_with_backoff(
+                embedder,
+                [chunk.embedding_text for chunk in batch],
+                max_retries=max_retries,
+                base_delay=retry_base_delay,
+                sleeper=sleeper,
+            )
+            _upsert_chunks(conn, batch, vectors)
+            conn.commit()
+
+            completed.update(
+                checkpoint_key(chunk.act_code, chunk.section_number)
+                for chunk in batch
+            )
+            if checkpoint_file is not None:
+                save_checkpoint(checkpoint_file, completed)
+
         _upsert_crosswalk(conn, crosswalks)
+        conn.commit()
 
     logger.info(
         "ingestion_completed",
@@ -186,18 +296,27 @@ def ingest_seed_data(
             "statutes": len(statutes),
             "chunks": len(chunks),
             "crosswalks": len(crosswalks),
+            "skipped": skipped,
+            "law_pack": law_pack,
         },
     )
     return IngestionSummary(
         statutes=len(statutes),
         chunks=len(chunks),
         crosswalks=len(crosswalks),
+        skipped=skipped,
     )
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Ingest verified NyayaSetu statute seeds")
-    parser.add_argument("--seed-dir", type=Path, default=DEFAULT_SEED_DIR)
+    parser = argparse.ArgumentParser(description="Ingest verified NyayaSetu statute corpora")
+    parser.add_argument("--seed-dir", type=Path, default=None)
+    parser.add_argument(
+        "--source-dir",
+        type=Path,
+        default=None,
+        help="Parsed JSON corpus directory (takes precedence over --seed-dir)",
+    )
     parser.add_argument("--database-url", default=None)
     parser.add_argument(
         "--embedder",
@@ -205,16 +324,37 @@ def main(argv: Sequence[str] | None = None) -> int:
         default=None,
         help="Override EMBEDDINGS_PROVIDER (local is offline-only)",
     )
+    parser.add_argument("--law-pack", default=None)
     parser.add_argument("--batch-size", type=int, default=64)
+    parser.add_argument(
+        "--checkpoint-file",
+        type=Path,
+        default=None,
+        help="Resume checkpoint (defaults to .ingestion_checkpoint.json "
+        "when --source-dir is used)",
+    )
+    parser.add_argument("--max-retries", type=int, default=5)
+    parser.add_argument("--retry-base-delay", type=float, default=1.0)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s %(message)s")
 
+    corpus_dir = args.source_dir or args.seed_dir or DEFAULT_SEED_DIR
+
     if args.dry_run:
-        statutes, crosswalks = load_seed_data(args.seed_dir)
+        statutes, crosswalks = load_seed_data(corpus_dir)
+        if args.law_pack is not None:
+            statutes = [
+                item for item in statutes if item.law_pack == args.law_pack
+            ]
+            act_codes = {item.act_code for item in statutes}
+            crosswalks = [
+                item for item in crosswalks if item.new_act_code in act_codes
+            ]
+        chunks = build_chunks(statutes)
         print(
-            f"DRY RUN: {len(statutes)} statute records, "
+            f"DRY RUN: {len(statutes)} statute records, {len(chunks)} chunks, "
             f"{len(crosswalks)} crosswalk rows, no database writes"
         )
         return 0
@@ -225,6 +365,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         database_url = settings.database_url.get_secret_value()
     if not database_url:
         parser.error("--database-url or DATABASE_URL is required")
+
+    checkpoint_file = args.checkpoint_file
+    if checkpoint_file is None and args.source_dir is not None:
+        checkpoint_file = Path(".ingestion_checkpoint.json")
 
     provider = args.embedder or settings.embeddings_provider
     api_key = (
@@ -247,17 +391,21 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
     try:
         summary = ingest_seed_data(
-            args.seed_dir,
+            corpus_dir,
             database_url,
             embedder,
             batch_size=args.batch_size,
+            law_pack=args.law_pack,
+            checkpoint_file=checkpoint_file,
+            max_retries=args.max_retries,
+            retry_base_delay=args.retry_base_delay,
         )
     finally:
         embedder.close()
 
     print(
         f"INGESTED: {summary.statutes} statutes, {summary.chunks} chunks, "
-        f"{summary.crosswalks} crosswalk rows"
+        f"{summary.crosswalks} crosswalk rows, {summary.skipped} checkpointed"
     )
     return 0
 

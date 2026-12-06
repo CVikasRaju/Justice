@@ -32,6 +32,16 @@ async def onboard_profile(
     request: Request,
 ) -> ProfileView:
     user = get_current_user(request)
+    services = request.app.state.services
+    if isinstance(services, Services) and services.rate_limiter is not None:
+        client_host = request.client.host if request.client else "unknown"
+        services.rate_limiter.check(
+            scope="auth",
+            subject=f"{client_host}:{user.id}",
+            limit=services.settings.rate_limit_auth_per_minute,
+            window_seconds=60,
+            detail="Too many profile updates. Please wait a minute.",
+        )
     try:
         return _profile(request).onboard(user.id, payload)
     except ProfileError as exc:

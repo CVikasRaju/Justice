@@ -47,6 +47,12 @@ htmlcov/
 service-account*.json
 credentials*.json
 
+# Official bare-act PDFs are large binaries fetched out of band
+.data/raw_pdfs/
+data/raw_pdfs/
+data/checkpoints/
+.ingestion_checkpoint.json
+
 # Local tooling / verification cache
 .cache/
 tmp/

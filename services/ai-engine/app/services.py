@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from app.agents.state_machine import CaseStateMachine
+from app.billing.razorpay_service import RazorpayService, RazorpayTransport
 from app.cases.service import CaseService
 from app.config import Settings
 from app.db import Database
@@ -18,6 +19,7 @@ from app.security.auth import SupabaseJWTVerifier
 from app.security.entitlements import EntitlementService
 from app.security.file_validator import FileValidator
 from app.security.pii_redactor import PIIRedactor
+from app.security.rate_limiter import SlidingWindowRateLimiter
 from app.storage.supabase_storage import StorageBackend, SupabaseStorage
 from ingestion.embeddings import build_embedder
 from rag.repository import PostgresStatuteRepository
@@ -39,8 +41,11 @@ class Services:
     cases: CaseService | None
     privacy: PrivacyService | None
     profile: ProfileService | None
+    billing: RazorpayService | None
     pipeline: AnalysisPipeline | None
     analysis_store: AnalysisStore | None
+    consent: ConsentService | None = None
+    rate_limiter: SlidingWindowRateLimiter | None = None
 
 
 def build_services(
@@ -49,6 +54,7 @@ def build_services(
     storage: StorageBackend | None = None,
     llm: LLMProvider | None = None,
     pipeline: AnalysisPipeline | None = None,
+    razorpay_transport: RazorpayTransport | None = None,
 ) -> Services:
     database = (
         Database(settings.database_url.get_secret_value())
@@ -72,8 +78,15 @@ def build_services(
     cases: CaseService | None = None
     privacy: PrivacyService | None = None
     profile: ProfileService | None = None
+    billing: RazorpayService | None = None
     if database and audit:
         profile = ProfileService(database, audit)
+        billing = RazorpayService(
+            database=database,
+            settings=settings,
+            audit=audit,
+            transport=razorpay_transport,
+        )
     if database and entitlements and audit and consent:
         cases = CaseService(
             database=database,
@@ -132,8 +145,11 @@ def build_services(
         cases=cases,
         privacy=privacy,
         profile=profile,
+        billing=billing,
         pipeline=resolved_pipeline,
         analysis_store=analysis_store,
+        consent=consent,
+        rate_limiter=SlidingWindowRateLimiter(),
     )
 
 

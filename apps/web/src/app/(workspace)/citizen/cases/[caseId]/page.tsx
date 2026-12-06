@@ -52,6 +52,7 @@ export default async function CasePage({
       title={parsedCase.data.title}
       domain={parsedCase.data.domain}
       jurisdictionState={parsedCase.data.jurisdiction_state}
+      isCasePackUnlocked={parsedCase.data.is_case_pack_unlocked}
       facts={parsedCase.data.intake_facts}
       latest={latest}
     />

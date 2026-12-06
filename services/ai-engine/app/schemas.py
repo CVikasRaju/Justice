@@ -82,6 +82,7 @@ class DraftBody(BaseModel):
     query: str = Field(min_length=3, max_length=5000)
     facts: dict[str, Any] = Field(default_factory=dict)
     case_id: uuid.UUID | None = None
+    clarification_answers: dict[str, str] = Field(default_factory=dict)
 
 
 SelfSelectableRole = Literal["citizen", "advocate", "student", "police_io"]
@@ -111,3 +112,27 @@ class ProfileView(BaseModel):
     state_jurisdiction: str | None
     city: str | None
     is_adult_confirmed: bool
+
+
+PaidPlanCode = Literal[
+    "citizen_case_pack",
+    "citizen_plus",
+    "student",
+    "advocate_pro",
+]
+
+
+class CheckoutRequest(BaseModel):
+    plan_code: PaidPlanCode
+    case_id: uuid.UUID | None = None
+
+
+class CheckoutSessionView(BaseModel):
+    key_id: str
+    order_id: str | None
+    subscription_id: str | None
+    amount: int
+    currency: str
+    plan_code: str
+    name: str
+    description: str

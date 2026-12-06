@@ -23,6 +23,15 @@ export default async function PrivacyPage() {
     .order("consented_at", { ascending: false });
 
   const records = parseConsents(consents);
+  const env = getPublicEnv();
+  const grievanceOfficer =
+    env.NEXT_PUBLIC_GRIEVANCE_OFFICER_NAME &&
+    env.NEXT_PUBLIC_GRIEVANCE_OFFICER_EMAIL
+      ? {
+          name: env.NEXT_PUBLIC_GRIEVANCE_OFFICER_NAME,
+          email: env.NEXT_PUBLIC_GRIEVANCE_OFFICER_EMAIL,
+        }
+      : null;
 
   return (
     <div className="space-y-6">
@@ -40,7 +49,8 @@ export default async function PrivacyPage() {
 
       <PrivacyCenter
         records={records}
-        noticeVersion={getPublicEnv().NEXT_PUBLIC_CONSENT_NOTICE_VERSION}
+        noticeVersion={env.NEXT_PUBLIC_CONSENT_NOTICE_VERSION}
+        grievanceOfficer={grievanceOfficer}
       />
     </div>
   );

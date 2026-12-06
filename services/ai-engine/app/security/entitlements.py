@@ -21,6 +21,7 @@ class Feature(StrEnum):
     BASIC_ANALYSIS = "BASIC_ANALYSIS"
     OCR_ANALYZE = "OCR_ANALYZE"
     DRAFT_GENERATE = "DRAFT_GENERATE"
+    ADVOCATE_TOOLS = "ADVOCATE_TOOLS"
 
 
 PAID_TIERS = frozenset(
@@ -33,6 +34,8 @@ PAID_TIERS = frozenset(
     }
 )
 PAYWALLED_FEATURES = frozenset({Feature.OCR_ANALYZE, Feature.DRAFT_GENERATE})
+# Advocate and student workspaces are paid tools, never a free-tier feature.
+ADVOCATE_TIERS = frozenset({"student", "advocate_pro"})
 
 
 class EntitlementError(Exception):
@@ -141,12 +144,38 @@ class EntitlementService:
             if status != "active":
                 raise EntitlementError(403, "Your subscription is not active")
 
+            if feature is Feature.ADVOCATE_TOOLS:
+                if tier not in ADVOCATE_TIERS:
+                    raise EntitlementError(
+                        403,
+                        "Advocate Pro or Student is required for advocate tools",
+                    )
+                return Entitlement(tier=tier, feature=feature)
+
             if feature in PAYWALLED_FEATURES:
-                if tier == "free" and (
-                    case_id is None
-                    or not self._case_pack_active(connection, user_id, case_id)
-                ):
-                    raise EntitlementError(403, "Payment required for this feature")
+                if tier == "free":
+                    if case_id is None or not self._case_pack_active(
+                        connection,
+                        user_id,
+                        case_id,
+                    ):
+                        raise EntitlementError(403, "Payment required for this feature")
+                    if feature is Feature.DRAFT_GENERATE:
+                        from typing import cast
+
+                        conn = cast(Any, connection)
+                        draft_row = conn.execute(
+                            "SELECT count(*) AS cnt FROM public.case_analyses "
+                            "WHERE case_id = %s AND user_id = %s "
+                            "AND structured_output->>'draft' IS NOT NULL",
+                            (case_id, user_id),
+                        ).fetchone()
+                        if draft_row is not None and int(draft_row["cnt"]) >= 5:
+                            raise EntitlementError(
+                                403,
+                                "Case Pack draft limit reached (5 drafts per case). "
+                                "Upgrade to Citizen Plus for unlimited drafts.",
+                            )
                 return Entitlement(tier=tier, feature=feature)
 
             if feature is not Feature.BASIC_ANALYSIS:

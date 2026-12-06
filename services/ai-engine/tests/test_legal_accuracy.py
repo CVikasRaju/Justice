@@ -135,12 +135,16 @@ def test_fake_bns_9999_is_stripped_and_never_reaches_the_client(phase2: Harness)
                 "arrest_status": False,
             },
         ),
-        citizen_payload(citation("BNS", "9999")),
+        citizen_payload(
+            citation("BNS", "9876"),
+            citation("Constitution", "550"),
+        ),
         citizen_payload(citation("BNS", "318")),
     )
 
     citations = _citations(response)
     assert ("BNS_2023", "318") in citations
-    assert all(section != "9999" for _, section in citations)
+    assert all(section not in {"9876", "550"} for _, section in citations)
     assert phase2.llm.calls == 2
-    assert "9999" in phase2.llm.messages_seen[1][-1]["content"]
+    assert "9876" in phase2.llm.messages_seen[1][-1]["content"]
+    assert "550" in phase2.llm.messages_seen[1][-1]["content"]

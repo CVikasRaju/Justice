@@ -184,7 +184,7 @@ export function AnalysisResult({ response, caseId }: AnalysisResultProps) {
         unverifiedRemoved={response.unverified_citations_removed}
       />
 
-      {caseId ? (
+      {caseId || output?.draft ? (
         <ComplaintExport caseId={caseId} draftText={output?.draft ?? null} />
       ) : null}
     </div>

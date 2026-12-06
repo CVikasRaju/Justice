@@ -11,6 +11,8 @@ const MIGRATIONS_DIR = path.join(ROOT, "supabase", "migrations");
 const EXPECTED_TABLES = [
   "advocate_directory",
   "audit_logs",
+  "billing_events",
+  "billing_invoices",
   "case_analyses",
   "case_documents",
   "cases",

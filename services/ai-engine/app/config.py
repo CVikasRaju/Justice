@@ -55,12 +55,18 @@ class Settings(BaseSettings):
     razorpay_key_id: str | None = None
     razorpay_key_secret: SecretStr | None = None
     razorpay_webhook_secret: SecretStr | None = None
+    razorpay_plan_citizen_plus: str | None = None
+    razorpay_plan_student: str | None = None
+    razorpay_plan_advocate_pro: str | None = None
 
     cors_allowed_origins: tuple[str, ...] = ("http://localhost:3000",)
 
     max_upload_bytes: int = 10 * 1024 * 1024
     max_pdf_pages: int = 30
     rate_limit_free_queries_per_day: int = 3
+    rate_limit_ai_per_minute: int = 20
+    rate_limit_ocr_per_ten_minutes: int = 5
+    rate_limit_auth_per_minute: int = 5
 
     @property
     def is_production(self) -> bool:

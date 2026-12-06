@@ -120,6 +120,16 @@ export interface ConsentRecord {
   notice_version: string;
 }
 
+export interface BillingInvoice {
+  id: string;
+  plan_code: string;
+  description: string;
+  amount_paise: number;
+  currency: string;
+  status: string;
+  paid_at: string;
+}
+
 export interface ErasureResponse {
   deleted_profile: boolean;
   deleted_cases: number;

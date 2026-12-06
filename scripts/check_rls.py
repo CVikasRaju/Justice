@@ -1,4 +1,4 @@
-"""Verify Row-Level Security coverage for the Phase 0 database schema.
+"""Verify Row-Level Security coverage for every committed migration.
 
 This check is intentionally static: it parses the committed migration and fails
 if any table is created without RLS, or if any table has no policy at all.
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-MIGRATION_PATH = REPO_ROOT / "supabase" / "migrations" / "001_initial_schema.sql"
+MIGRATIONS_DIR = REPO_ROOT / "supabase" / "migrations"
 
 EXPECTED_TABLES = (
     "profiles",
@@ -25,6 +25,8 @@ EXPECTED_TABLES = (
     "advocate_directory",
     "subscriptions",
     "audit_logs",
+    "billing_events",
+    "billing_invoices",
 )
 
 IDENTIFIER = r"[a-z_][a-z0-9_]*"
@@ -37,11 +39,15 @@ def strip_sql_comments(sql: str) -> str:
 
 
 def main() -> int:
-    if not MIGRATION_PATH.is_file():
-        print(f"FAIL  migration not found: {MIGRATION_PATH}")
+    migration_files = sorted(MIGRATIONS_DIR.glob("*.sql"))
+    if not migration_files:
+        print(f"FAIL  no migrations found in: {MIGRATIONS_DIR}")
         return 1
 
-    sql = strip_sql_comments(MIGRATION_PATH.read_text(encoding="utf-8"))
+    sql = "\n".join(
+        strip_sql_comments(path.read_text(encoding="utf-8"))
+        for path in migration_files
+    )
 
     created_tables = sorted(
         {
@@ -72,7 +78,10 @@ def main() -> int:
 
     failures: list[str] = []
 
-    print(f"Migration: {MIGRATION_PATH.relative_to(REPO_ROOT)}")
+    print(
+        "Migrations: "
+        + ", ".join(path.name for path in migration_files)
+    )
     print(f"Tables created: {len(created_tables)}")
 
     missing_tables = sorted(set(EXPECTED_TABLES) - set(created_tables))

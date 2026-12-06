@@ -60,6 +60,7 @@ export async function generateDraft(
     query: input.query,
     facts: input.facts,
     case_id: input.caseId ?? null,
+    clarification_answers: input.clarificationAnswers ?? {},
   });
 }
 

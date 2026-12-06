@@ -76,6 +76,14 @@ async def upload_document(
 ) -> DocumentView:
     user = get_current_user(request)
     services = _services(request)
+    if services.rate_limiter is not None:
+        services.rate_limiter.check(
+            scope="ocr",
+            subject=str(user.id),
+            limit=services.settings.rate_limit_ocr_per_ten_minutes,
+            window_seconds=600,
+            detail="OCR upload rate limit exceeded (5 uploads per 10 minutes).",
+        )
     try:
         assert services.cases is not None
         data = await file.read()

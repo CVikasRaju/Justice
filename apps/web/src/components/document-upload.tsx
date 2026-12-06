@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ChangeEvent, type FormEvent } from "react";
+import { useId, useState, type ChangeEvent, type FormEvent } from "react";
 
 import { AnalysisResult } from "@/components/analysis-result";
 import { analyzeDocument, validateUpload } from "@/lib/api/client";
@@ -21,6 +21,7 @@ export function DocumentUpload({
   caseId,
   facts,
 }: DocumentUploadProps) {
+  const fileInputId = useId();
   const [file, setFile] = useState<File | null>(null);
   const [result, setResult] = useState<AnalysisResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -85,13 +86,13 @@ export function DocumentUpload({
 
       <form onSubmit={handleSubmit} className="space-y-3">
         <label
-          htmlFor="case-document"
+          htmlFor={fileInputId}
           className="block text-sm font-medium text-slate-800"
         >
           Case document
         </label>
         <input
-          id="case-document"
+          id={fileInputId}
           type="file"
           accept="application/pdf,image/jpeg,image/png"
           onChange={handleFile}

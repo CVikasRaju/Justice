@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.env
+.env.*
+*.pem
+*.key
+
+# Tests stay in the build context for the `test` stage, but the runtime image
+# never copies them.
+*.pdf
+data/
+tmp/
+.cache/
+
+.git/
+.gitignore
+Dockerfile
+.dockerignore

@@ -66,7 +66,12 @@ def iter_text_files(root: Path):
             continue
         if any(part in SKIPPED_DIRECTORIES for part in path.parts):
             continue
-        if path.name in SKIPPED_FILES or path.name.startswith(".env.") and path.name != ".env.example":
+        skipped_env = (
+            path.name in SKIPPED_FILES
+            or path.name.startswith(".env.")
+            and path.name != ".env.example"
+        )
+        if skipped_env:
             continue
         if path.suffix.lower() not in TEXT_SUFFIXES and path.name != ".env.example":
             continue
@@ -136,7 +141,10 @@ def main() -> int:
         print(f"\nSECRET SCAN: FAILED ({len(findings)} finding(s))")
         return 1
 
-    print("SECRET SCAN: PASSED — no live credentials found; service role key is absent from apps/web.")
+    print(
+        "SECRET SCAN: PASSED — no live credentials found; "
+        "service role key is absent from apps/web."
+    )
     return 0
 
 

@@ -13,6 +13,7 @@ export const ALLOWED_API_PREFIXES = new Set([
   "drafts",
   "privacy",
   "profile",
+  "billing",
 ]);
 
 const SAFE_SEGMENT = /^[A-Za-z0-9_-]{1,128}$/;

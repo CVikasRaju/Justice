@@ -40,6 +40,7 @@ describe("citizen intake and clarification", () => {
   });
 
   it("asks for missing facts, then returns a full result for the same case", async () => {
+    const user = userEvent.setup({ delay: null });
     vi.mocked(fetch)
       .mockResolvedValueOnce(response({ id: "8d3c7f26-1c1c-4b1f-9b1a-1c9a4c7e1f22" }))
       .mockResolvedValueOnce(
@@ -74,28 +75,26 @@ describe("citizen intake and clarification", () => {
 
     render(<CaseIntake cases={[]} defaultState="Karnataka" />);
 
-    await userEvent.type(
-      screen.getByLabelText("Short case title"),
-      "FIR refusal at Indiranagar",
-    );
-    await userEvent.type(
-      screen.getByLabelText("What happened?"),
+    await user.click(screen.getByLabelText("Short case title"));
+    await user.paste("FIR refusal at Indiranagar");
+    await user.click(screen.getByLabelText("What happened?"));
+    await user.paste(
       "The police refused to register my FIR and did not give me a reason.",
     );
-    await userEvent.click(
+    await user.click(
       screen.getByRole("button", { name: "Create case and analyse" }),
     );
 
     expect(
       await screen.findByText(/A few facts are still missing/),
     ).toBeInTheDocument();
-    await userEvent.type(
+    await user.click(
       screen.getByLabelText(
         "Has an FIR been registered, and at which police station?",
       ),
-      "No FIR has been registered yet.",
     );
-    await userEvent.click(
+    await user.paste("No FIR has been registered yet.");
+    await user.click(
       screen.getByRole("button", { name: "Answer and continue" }),
     );
 

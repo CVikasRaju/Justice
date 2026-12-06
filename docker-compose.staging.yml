@@ -1,0 +1,73 @@
+# ============================================================================
+# NyayaSetu AI — local container smoke stack
+# ============================================================================
+# Usage:
+#   cp .env.example .env && fill the required values
+#   docker compose -f docker-compose.staging.yml up --build
+#
+# Every credential is interpolated from your shell or root `.env`; none is
+# committed here. The pgvector database is disposable and for smoke testing
+# only. Apply supabase/migrations/*.sql before exercising database-backed
+# routes; authentication still uses the configured hosted Supabase project.
+# ============================================================================
+
+name: nyayasetu-staging
+
+x-engine-environment: &engine-environment
+  ENVIRONMENT: production
+  UVICORN_WORKERS: ${UVICORN_WORKERS:-2}
+  SUPABASE_URL: ${SUPABASE_URL:?Set SUPABASE_URL in .env}
+  SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:?Set SUPABASE_SERVICE_ROLE_KEY in .env}
+  SUPABASE_JWT_SECRET: ${SUPABASE_JWT_SECRET:-}
+  SUPABASE_JWT_AUDIENCE: ${SUPABASE_JWT_AUDIENCE:-authenticated}
+  SUPABASE_JWKS_URL: ${SUPABASE_JWKS_URL:-}
+  SUPABASE_STORAGE_BUCKET: ${SUPABASE_STORAGE_BUCKET:-case-documents}
+  DATABASE_URL: postgresql://${POSTGRES_USER:?Set POSTGRES_USER in .env}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:?Set POSTGRES_DB in .env}
+  CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:?Set CORS_ALLOWED_ORIGINS in .env}
+  LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+  LLM_MODEL: ${LLM_MODEL:-gemini-2.5-flash}
+  EMBEDDINGS_PROVIDER: ${EMBEDDINGS_PROVIDER:-gemini}
+  EMBEDDINGS_API_KEY: ${EMBEDDINGS_API_KEY:-}
+  EMBEDDINGS_MODEL: ${EMBEDDINGS_MODEL:-gemini-embedding-001}
+  EMBEDDINGS_DIMENSION: ${EMBEDDINGS_DIMENSION:-1536}
+  RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-}
+  RAZORPAY_KEY_SECRET: ${RAZORPAY_KEY_SECRET:-}
+  RAZORPAY_WEBHOOK_SECRET: ${RAZORPAY_WEBHOOK_SECRET:-}
+  RAZORPAY_PLAN_CITIZEN_PLUS: ${RAZORPAY_PLAN_CITIZEN_PLUS:-}
+  RAZORPAY_PLAN_STUDENT: ${RAZORPAY_PLAN_STUDENT:-}
+  RAZORPAY_PLAN_ADVOCATE_PRO: ${RAZORPAY_PLAN_ADVOCATE_PRO:-}
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+    ports:
+      - "5432:5432"
+    volumes:
+      - staging_db:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  ai-engine:
+    build:
+      context: ./services/ai-engine
+      dockerfile: Dockerfile
+      target: runtime
+    environment: *engine-environment
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  staging_db:

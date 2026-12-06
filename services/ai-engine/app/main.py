@@ -1,10 +1,12 @@
 from __future__ import annotations
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 
 from app.config import Settings, get_settings
 from app.routes.analysis import router as analysis_router
+from app.routes.billing import router as billing_router
 from app.routes.cases import router as cases_router
 from app.routes.drafts import router as drafts_router
 from app.routes.health import router as health_router
@@ -12,6 +14,7 @@ from app.routes.ocr import router as ocr_router
 from app.routes.privacy import router as privacy_router
 from app.routes.profile import router as profile_router
 from app.security.auth import AuthMiddleware
+from app.security.rate_limiter import RateLimitError
 from app.services import Services, build_services, default_llm
 
 
@@ -49,6 +52,18 @@ def create_app(
     )
     app.add_middleware(AuthMiddleware, verifier=app_services.auth)
 
+    @app.exception_handler(RateLimitError)
+    async def rate_limit_handler(
+        request: Request,
+        exc: RateLimitError,
+    ) -> JSONResponse:
+        del request
+        return JSONResponse(
+            status_code=exc.status_code,
+            content={"detail": exc.detail},
+            headers={"Retry-After": str(exc.retry_after_seconds)},
+        )
+
     app.include_router(
         health_router,
         prefix=resolved.api_v1_prefix,
@@ -60,6 +75,7 @@ def create_app(
     app.include_router(ocr_router, prefix=resolved.api_v1_prefix)
     app.include_router(privacy_router, prefix=resolved.api_v1_prefix)
     app.include_router(profile_router, prefix=resolved.api_v1_prefix)
+    app.include_router(billing_router, prefix=resolved.api_v1_prefix)
 
     return app
 

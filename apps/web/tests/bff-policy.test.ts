@@ -16,6 +16,9 @@ describe("BFF path allowlist", () => {
     expect(resolveApiPath(["privacy", "erase-account"])).toBe(
       "/api/v1/privacy/erase-account",
     );
+    expect(resolveApiPath(["billing", "checkout"])).toBe(
+      "/api/v1/billing/checkout",
+    );
   });
 
   it("rejects unknown prefixes and traversal", () => {
